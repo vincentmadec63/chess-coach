@@ -1,0 +1,409 @@
+{
+ "out": "/root/gta6/replay/gta6_no-replay-worm_2026-11-28.mp4",
+ "source": "Source: BGR, Engadget, Insider Gaming, GamesRadar",
+ "seed": 52,
+ "worm": true,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "city",
+   "day",
+   "jason",
+   "lucia",
+   "car"
+  ]
+ },
+ "segments": [
+  {
+   "say": "GTA 6 cut a feature GTA 5 players loved.",
+   "card": {
+    "type": "title",
+    "kicker": "GTA 6 vs GTA 5",
+    "lines": [
+     {
+      "t": "NO MORE"
+     },
+     {
+      "t": "REPLAYS",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 992.2,
+     "d": 6.6,
+     "x": 0.5,
+     "tags": [
+      "aerial",
+      "city",
+      "skyline",
+      "day",
+      "water",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "EL-aerial",
+     "desc": "Vice City vue du ciel, chaussée et baie"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1128.1,
+     "d": 4.8,
+     "x": 0.5,
+     "tags": [
+      "skydive",
+      "aerial",
+      "city",
+      "skyline",
+      "day",
+      "vicecity",
+      "stunt"
+     ],
+     "q": 3,
+     "group": "EL-skydive",
+     "desc": "Saut en chute libre au-dessus de Vice City"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1133.1,
+     "d": 5.55,
+     "x": 0.5,
+     "tags": [
+      "parachute",
+      "aerial",
+      "city",
+      "skyline",
+      "day",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "EL-skydive",
+     "desc": "Parachute au-dessus de la ville"
+    }
+   ]
+  },
+  {
+   "say": "Finish a story mission, and it's done. There's no replay option.",
+   "card": {
+    "type": "title",
+    "kicker": "Story missions",
+    "lines": [
+     {
+      "t": "NO REPLAY"
+     },
+     {
+      "t": "OPTION",
+      "c": "coral"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 7.2,
+     "d": 6.5,
+     "x": 0.5,
+     "tags": [
+      "night",
+      "jason",
+      "lucia",
+      "walk",
+      "street"
+     ],
+     "q": 1,
+     "group": "EL-projects",
+     "desc": "Jason et Lucia marchent de nuit vers un immeuble"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1013.35,
+     "d": 3.4,
+     "x": 0.45,
+     "tags": [
+      "jason",
+      "lucia",
+      "couple",
+      "day",
+      "street"
+     ],
+     "q": 3,
+     "group": "EL-van2",
+     "desc": "Jason et Lucia côte à côte dans la rue"
+    }
+   ]
+  },
+  {
+   "say": "The gold medal challenges from GTA 5 are gone too.",
+   "card": {
+    "type": "list",
+    "title": "GTA 5 vs GTA 6",
+    "rows": [
+     {
+      "l": "Mission replay",
+      "r": "Yes / No"
+     },
+     {
+      "l": "Gold medals",
+      "r": "Yes / No",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 506.2,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "city",
+      "day",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-drive",
+     "desc": "Conduite en décapotable dans Vice City"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 510.4,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "city",
+      "day",
+      "vicecity",
+      "gameplay",
+      "traffic"
+     ],
+     "q": 3,
+     "group": "EL-drive",
+     "desc": "Conduite, circulation"
+    }
+   ]
+  },
+  {
+   "say": "Rockstar even scrapped a fridge restock system. The reason was realism.",
+   "card": {
+    "type": "title",
+    "kicker": "Also cut",
+    "lines": [
+     {
+      "t": "FRIDGE"
+     },
+     {
+      "t": "RESTOCKS",
+      "c": "cyan"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 395.2,
+     "d": 6.5,
+     "x": 0.45,
+     "tags": [
+      "lucia",
+      "interior",
+      "apartment",
+      "phone"
+     ],
+     "q": 1,
+     "group": "EL-apart",
+     "desc": "Lucia allongée sur le lit, téléphone"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 431.0,
+     "d": 12.5,
+     "x": 0.5,
+     "tags": [
+      "jason",
+      "interior",
+      "apartment"
+     ],
+     "q": 1,
+     "group": "EL-apart",
+     "desc": "Jason traverse l'appartement et la cuisine"
+    }
+   ]
+  },
+  {
+   "say": "Want a mission back? Use a manual save. You only get 15 slots!",
+   "card": {
+    "type": "stat",
+    "kicker": "Only way back",
+    "value": "15",
+    "label": "manual save slots"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1042.35,
+     "d": 2.4,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "beach",
+      "keys",
+      "day",
+      "swim"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Plongeon depuis un ponton dans la mer"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1045.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "jetski",
+      "sunset",
+      "boat"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Jet-ski au coucher du soleil"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Out_Now/GTAVI_Out_Now.mp4",
+     "t": 12.75,
+     "d": 1.3,
+     "x": 0.5,
+     "tags": [
+      "boat",
+      "yacht",
+      "water",
+      "day"
+     ],
+     "q": 2,
+     "group": "ON",
+     "desc": "Yacht vu de l'arrière"
+    }
+   ]
+  },
+  {
+   "say": "Would you replay GTA 6 missions if you could? Follow for more GTA 6 news.",
+   "card": {
+    "type": "title",
+    "kicker": "Your call",
+    "lines": [
+     {
+      "t": "REPLAY"
+     },
+     {
+      "t": "MISSIONS?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 750.2,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "palms",
+      "water",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Berline sur la route du front de mer"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 758.6,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "palms",
+      "vicecity",
+      "gameplay",
+      "highway",
+      "traffic"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Autoroute, circulation"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1030.1,
+     "d": 2.8,
+     "x": 0.5,
+     "tags": [
+      "swamp",
+      "nature",
+      "boat",
+      "airboat",
+      "day",
+      "water"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Hydroglisseur dans le marais"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 992.2,
+   "d": 6.6,
+   "x": 0.5,
+   "tags": [
+    "aerial",
+    "city",
+    "skyline",
+    "day",
+    "water",
+    "vicecity"
+   ],
+   "q": 3,
+   "group": "EL-aerial",
+   "desc": "Vice City vue du ciel, chaussée et baie"
+  },
+  "kicker": "GTA 6 VS GTA 5",
+  "lines": [
+   "NO MORE",
+   "REPLAYS:sun"
+  ]
+ }
+}
