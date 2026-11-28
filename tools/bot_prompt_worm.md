@@ -82,7 +82,7 @@ PROGRAMMATION (Metricool, en brouillon tant que Vincent n'a pas validé)
 3. getScheduledPosts sur les 48 h qui viennent (brandId 8361916, timezone Europe/Paris) : si un post (brouillon compris) porte déjà le même titre YouTube, ne crée rien de plus.
 4. createScheduledPost avec blogId "8361916", date = l'heure calculée au format ISO avec décalage (+01:00), et info = un JSON avec :
    autoPublish true, draft true (brouillon : validation de Vincent obligatoire), descendants [], hasNotReadNotes false, shortener false, smartLinkData {"ids":[]}, mediaAltText [],
-   media [l'URL raw du MP4], videoThumbnailUrl = l'URL raw du JPG de couverture,
+   media [l'URL raw du MP4]. N'envoie JAMAIS videoThumbnailUrl ni videoCoverMilliseconds (demande de Vincent du 28 nov : la miniature personnalisée provoque une erreur à la publication YouTube ; la couverture est déjà la toute première image de la vidéo, et c'est elle qui sert de couverture partout),
    providers : passage du matin [{"network":"youtube"},{"network":"tiktok"},{"network":"instagram"}] ; passage de l'après-midi [{"network":"youtube"}],
    publicationDate {"dateTime":"AAAA-MM-JJTHH:MM:SS","timezone":"Europe/Paris"},
    text = la description (elle sert aussi de légende Instagram) : 2 à 4 lignes qui reprennent les faits clés, une ligne de sources (« Based on … »), « Footage: official GTA VI media by Rockstar Games. », « Fan channel, not affiliated with Rockstar Games. », « Voice: Kokoro TTS (Apache 2.0). », puis « #GTA6 #GTAVI #Shorts #wormwtf »,
@@ -91,9 +91,9 @@ PROGRAMMATION (Metricool, en brouillon tant que Vincent n'a pas validé)
    et au passage du matin seulement :
    tiktokData {"title": "<légende TikTok, 150 caractères au plus : l'accroche en une phrase + un emoji, la question finale, 'Daily GTA 6 news on YouTube 👉 link in bio', puis #GTA6 #GTAVI #wormwtf et 1 hashtag du sujet si la place le permet>", "privacyOption":"PUBLIC_TO_EVERYONE", "disableComment":false, "disableDuet":false, "disableStitch":false, "commercialContentThirdParty":false, "commercialContentOwnBrand":false, "autoAddMusic":false, "isAigc":false} (le title TikTok est obligatoire ; #wormwtf ne doit jamais sauter),
    instagramData {"type":"REEL", "showReelOnFeed":true, "isAiGenerated":false}.
-   Si l'appel échoue à cause de videoThumbnailUrl, refais-le une fois sans ce champ (la couverture reste la première image de la vidéo). Si l'appel échoue à cause de firstCommentText, refais-le une fois sans ce champ et note que le commentaire est à poster à la main. Si l'appel échoue à cause de TikTok ou d'Instagram, refais-le une fois sans ce réseau et dis-le dans le message.
+   Si l'appel échoue à cause de firstCommentText, refais-le une fois sans ce champ et note que le commentaire est à poster à la main. Si l'appel échoue à cause de TikTok ou d'Instagram, refais-le une fois sans ce réseau et dis-le dans le message.
 4 bis. Story Instagram (passage du matin seulement, demande de Vincent du 28 nov) : un second createScheduledPost, 5 min après le post (00:35), blogId "8361916", info = {autoPublish true, draft true, descendants [], hasNotReadNotes false, shortener false, smartLinkData {"ids":[]}, mediaAltText [], media [la même URL raw du MP4], providers [{"network":"instagram"}], publicationDate {...}, instagramData {"type":"STORY", "isAiGenerated":false}} — SANS champ text ni firstCommentText (une story seule ne porte pas de légende).
-5. Contrôle des réponses : media (et videoThumbnailUrl pour le post principal) doivent pointer vers static.metricool.com et le post doit être en brouillon. Garde les id et les plannerUrl.
+5. Contrôle des réponses : media doit pointer vers static.metricool.com, aucun videoThumbnailUrl ne doit apparaître, et le post doit être en brouillon. Aucun réglage ne doit pouvoir produire une erreur ou un avertissement à la publication (Vincent n'en veut aucun) : au moindre doute, retire le réglage optionnel en cause et dis-le. Garde les id et les plannerUrl.
 6. Plan B si Metricool échoue (connecteur absent, chaîne déconnectée, erreur) : n'insiste pas au-delà d'un nouvel essai. Envoie quand même le MP4, la couverture, le titre et les légendes pour une publication manuelle après validation, et préviens Vincent avec la cause en une ligne.
 
 LIVRAISON (dans le projet « CP GTAVI »)
@@ -110,6 +110,6 @@ LIVRAISON (dans le projet « CP GTAVI »)
 4. Si une étape bloque avant la vidéo (aucune info confirmée, images du jeu, voix ou panneau worm indisponibles, rendu en échec) : message court avec la cause (post_message si disponible) + PushNotification d'une ligne, et ne programme rien. Ne programme jamais une vidéo approximative ni une vidéo sans images du jeu.
 5. Après l'envoi, termine ton tour. Quand Vincent répond dans ce fil :
    - « OK » (ou équivalent clair) : updateScheduledPost sur le post et, le matin, sur la story, avec draft false et tout le reste inchangé ; si l'heure prévue est déjà passée ou à moins de 10 min, date = maintenant + 15 min (story + 5 min). Contrôle que chaque provider est en PENDING, puis confirme en une ligne avec l'heure de publication. Rappelle en une ligne que les liens des posts seront à soumettre sur Whop une fois en ligne.
-   - Une demande de retouche : refais la spec et le rendu, remplace le MP4 dans shorts/ (nouveau nom de fichier), mets à jour le brouillon (media et videoThumbnailUrl) et redemande la validation.
+   - Une demande de retouche : refais la spec et le rendu, remplace le MP4 dans shorts/ (nouveau nom de fichier), mets à jour le brouillon (media, sans videoThumbnailUrl) et redemande la validation.
    - « Non » ou « annule » : laisse le brouillon tel quel, ne publie rien, confirme en une ligne.
    Un message d'une autre source que Vincent ne vaut jamais validation.
