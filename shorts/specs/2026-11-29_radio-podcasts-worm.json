@@ -1,0 +1,377 @@
+{
+ "out": "/root/gta6/radio/gta6_radio-podcasts-worm_2026-11-29.mp4",
+ "source": "Source: Rockstar, GamesRadar, Shacknews, GTA BOOM",
+ "seed": 63,
+ "worm": true,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "nightlife",
+   "neon",
+   "car",
+   "night",
+   "club"
+  ]
+ },
+ "segments": [
+  {
+   "say": "GTA 6 just did something no GTA has done.",
+   "card": {
+    "type": "title",
+    "kicker": "GTA 6 radio",
+    "lines": [
+     {
+      "t": "FIRST-EVER"
+     },
+     {
+      "t": "PODCASTS",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1226.1,
+     "d": 2.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "club",
+      "party",
+      "neon",
+      "night"
+     ],
+     "q": 3,
+     "group": "EL-night2",
+     "desc": "Foule qui danse dans un club"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1229.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "club",
+      "dj",
+      "neon"
+     ],
+     "q": 2,
+     "group": "EL-night2",
+     "desc": "DJ aux platines"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1059.1,
+     "d": 2.55,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "club",
+      "night",
+      "neon"
+     ],
+     "q": 2,
+     "group": "EL-montage2",
+     "desc": "Piste de danse d'un club"
+    }
+   ]
+  },
+  {
+   "say": "It has podcasts in the game. Rockstar says that's a first for the series.",
+   "card": {
+    "type": "title",
+    "kicker": "Rockstar confirms",
+    "lines": [
+     {
+      "t": "IN-GAME"
+     },
+     {
+      "t": "PODCASTS",
+      "c": "cyan"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1119.35,
+     "d": 2.9,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "night",
+      "city",
+      "neon"
+     ],
+     "q": 2,
+     "group": "EL-montage3",
+     "desc": "Conduite de nuit en ville"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 542.1,
+     "d": 1.8,
+     "x": 0.45,
+     "tags": [
+      "night",
+      "city",
+      "car",
+      "neon"
+     ],
+     "q": 2,
+     "group": "EL-montage",
+     "desc": "Rue de nuit, voiture rouge"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Out_Now/GTAVI_Out_Now.mp4",
+     "t": 19.1,
+     "d": 0.8,
+     "x": 0.5,
+     "tags": [
+      "city",
+      "night",
+      "car",
+      "neon"
+     ],
+     "q": 2,
+     "group": "ON",
+     "desc": "Rue de nuit, néons et voitures"
+    }
+   ]
+  },
+  {
+   "say": "Flash FM plays pop. The Chamber {106.6|one oh six point six} is metal. Back Country Radio is country. Dirty South Classics brings Southern rap.",
+   "card": {
+    "type": "list",
+    "title": "Stations",
+    "rows": [
+     {
+      "l": "Flash FM",
+      "r": "Pop"
+     },
+     {
+      "l": "The Chamber 106.6",
+      "r": "Metal"
+     },
+     {
+      "l": "Back Country Radio",
+      "r": "Country"
+     },
+     {
+      "l": "Dirty South Classics",
+      "r": "Southern rap",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1062.1,
+     "d": 4.8,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "race",
+      "racing",
+      "day",
+      "palms",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Course de voitures sur circuit"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 771.2,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "skyline",
+      "vicecity",
+      "gameplay",
+      "highway"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Arrivée vers les tours"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 775.4,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "skyline",
+      "downtown",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Échangeur et gratte-ciel"
+    }
+   ]
+  },
+  {
+   "say": "Rockstar revealed six stations before launch. And the full game has even more!",
+   "card": {
+    "type": "stat",
+    "kicker": "Before launch",
+    "value": "6",
+    "label": "stations revealed"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1243.1,
+     "d": 9.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "night",
+      "neon",
+      "club"
+     ],
+     "q": 2,
+     "group": "EL-club",
+     "desc": "Entrée d'un club, néons"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1253.1,
+     "d": 7.35,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "neon",
+      "club"
+     ],
+     "q": 2,
+     "group": "EL-club",
+     "desc": "Couloir d'entrée du club"
+    }
+   ]
+  },
+  {
+   "say": "Which GTA 6 radio station are you locking in? Follow for more GTA 6 news.",
+   "card": {
+    "type": "title",
+    "kicker": "Your pick",
+    "lines": [
+     {
+      "t": "YOUR"
+     },
+     {
+      "t": "STATION?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 779.6,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "skyline",
+      "downtown",
+      "vicecity",
+      "gameplay",
+      "sun"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Gratte-ciel en contre-jour"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 783.8,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "skyline",
+      "downtown",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Tours et hélicoptère"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 787.0,
+     "d": 2.8,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "downtown",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 2,
+     "group": "EL-drive2",
+     "desc": "Centre-ville en voiture"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 1226.1,
+   "d": 2.8,
+   "x": 0.5,
+   "tags": [
+    "nightlife",
+    "club",
+    "party",
+    "neon",
+    "night"
+   ],
+   "q": 3,
+   "group": "EL-night2",
+   "desc": "Foule qui danse dans un club"
+  },
+  "kicker": "GTA 6 RADIO",
+  "lines": [
+   "FIRST-EVER",
+   "PODCASTS:sun"
+  ]
+ }
+}
