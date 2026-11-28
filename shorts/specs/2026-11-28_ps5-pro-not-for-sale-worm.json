@@ -1,0 +1,400 @@
+{
+ "out": "/root/gta6/ps5/gta6_ps5-pro-worm_2026-11-28.mp4",
+ "source": "Source: Beebom, Notebookcheck, Khel Now",
+ "seed": 41,
+ "worm": true,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "city",
+   "night",
+   "neon",
+   "vicecity",
+   "palms"
+  ]
+ },
+ "segments": [
+  {
+   "say": "This GTA 6 {PS5 Pro|P S five Pro}? You can't buy it.",
+   "card": {
+    "type": "title",
+    "kicker": "GTA 6 PS5 Pro",
+    "lines": [
+     {
+      "t": "NOT FOR"
+     },
+     {
+      "t": "SALE",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1207.1,
+     "d": 5.8,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "night",
+      "skyline",
+      "city"
+     ],
+     "q": 2,
+     "group": "EL-night1",
+     "desc": "4x4 vers la skyline illuminée"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1214.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "city",
+      "night",
+      "neon",
+      "skyscraper",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "EL-night1",
+     "desc": "Gratte-ciel au néon rose"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1233.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "night",
+      "aerial",
+      "neon",
+      "city"
+     ],
+     "q": 2,
+     "group": "EL-night2",
+     "desc": "La ville de nuit vue d'en haut, néon arc-en-ciel"
+    }
+   ]
+  },
+  {
+   "say": "Miami Heat players got custom ones. Made just for them.",
+   "card": {
+    "type": "title",
+    "kicker": "Who got one",
+    "lines": [
+     {
+      "t": "MIAMI HEAT"
+     },
+     {
+      "t": "PLAYERS",
+      "c": "coral"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 594.1,
+     "d": 5.8,
+     "x": 0.45,
+     "tags": [
+      "jason",
+      "rooftop",
+      "city",
+      "day",
+      "party",
+      "crowd",
+      "skyline"
+     ],
+     "q": 3,
+     "group": "EL-rooftop",
+     "desc": "Jason sur le rooftop, skyline de Vice City"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1108.62,
+     "d": 2.13,
+     "x": 0.5,
+     "tags": [
+      "beach",
+      "crowd",
+      "day",
+      "vicecity",
+      "umbrellas"
+     ],
+     "q": 3,
+     "group": "EL-beach",
+     "desc": "Plage bondée, parasols jaunes"
+    }
+   ]
+  },
+  {
+   "say": "Each one came in a case. The console. Two DualSense controllers. A copy of the game.",
+   "card": {
+    "type": "list",
+    "title": "In the case",
+    "rows": [
+     {
+      "l": "Console",
+      "r": "PS5 Pro"
+     },
+     {
+      "l": "Controllers",
+      "r": "2 DualSense"
+     },
+     {
+      "l": "Game",
+      "r": "GTA 6",
+      "hl": true
+     },
+     {
+      "l": "Case",
+      "r": "Custom"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 754.4,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "palms",
+      "sun",
+      "vicecity",
+      "gameplay",
+      "highway"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Autoroute sous les palmiers, contre-jour"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 762.8,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "palms",
+      "sun",
+      "vicecity",
+      "gameplay",
+      "highway"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Autoroute, soleil entre les palmiers"
+    }
+   ]
+  },
+  {
+   "say": "The design is pure Vice City. Palm trees, neon, and the 6 logo.",
+   "card": {
+    "type": "title",
+    "kicker": "The design",
+    "lines": [
+     {
+      "t": "PALMS"
+     },
+     {
+      "t": "+ NEON",
+      "c": "pink"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1221.1,
+     "d": 4.8,
+     "x": 0.45,
+     "tags": [
+      "car",
+      "race",
+      "racing",
+      "sunset",
+      "night",
+      "neon",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-night2",
+     "desc": "Course de rue au crépuscule, néons sous la voiture"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1218.1,
+     "d": 2.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "party",
+      "pool",
+      "night",
+      "neon"
+     ],
+     "q": 3,
+     "group": "EL-night2",
+     "desc": "Fête au bord d'une piscine néon"
+    }
+   ]
+  },
+  {
+   "say": "A retail version? Not announced. Not by Sony. Not by Rockstar!",
+   "card": {
+    "type": "stat",
+    "kicker": "Sony & Rockstar",
+    "value": "0",
+    "label": "retail versions announced"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 745.1,
+     "d": 4.8,
+     "x": 0.55,
+     "tags": [
+      "city",
+      "skyline",
+      "aerial",
+      "day",
+      "vicecity",
+      "helicopter"
+     ],
+     "q": 3,
+     "group": "EL-overlook",
+     "desc": "Panorama de Vice City, hélicoptère"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 992.2,
+     "d": 6.6,
+     "x": 0.5,
+     "tags": [
+      "aerial",
+      "city",
+      "skyline",
+      "day",
+      "water",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "EL-aerial",
+     "desc": "Vice City vue du ciel, chaussée et baie"
+    }
+   ]
+  },
+  {
+   "say": "Would you pay extra for a GTA 6 {PS5 Pro|P S five Pro}? Follow for more GTA 6 news.",
+   "card": {
+    "type": "title",
+    "kicker": "Your call",
+    "lines": [
+     {
+      "t": "PAY EXTRA"
+     },
+     {
+      "t": "FOR ONE?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 735.1,
+     "d": 9.42,
+     "x": 0.35,
+     "tags": [
+      "jason",
+      "skyline",
+      "city",
+      "day",
+      "overlook"
+     ],
+     "q": 2,
+     "group": "EL-overlook",
+     "desc": "Jason et un homme face à la skyline"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 676.1,
+     "d": 9.7,
+     "x": 0.4,
+     "tags": [
+      "jason",
+      "rooftop",
+      "skyline",
+      "city",
+      "day"
+     ],
+     "q": 3,
+     "group": "EL-rooftop2",
+     "desc": "Jason discute face à la skyline de Vice City"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1049.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "kayak",
+      "city",
+      "skyline",
+      "day"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Kayak sur un canal, skyline"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 1207.1,
+   "d": 5.8,
+   "x": 0.5,
+   "tags": [
+    "car",
+    "night",
+    "skyline",
+    "city"
+   ],
+   "q": 2,
+   "group": "EL-night1",
+   "desc": "4x4 vers la skyline illuminée"
+  },
+  "kicker": "GTA 6",
+  "lines": [
+   "NOT FOR SALE",
+   "PS5 PRO:sun"
+  ]
+ }
+}
