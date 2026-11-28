@@ -781,7 +781,7 @@ def paste_alpha(fr, im, x, y, alpha=1.0, scale=1.0):
     fr.paste(im, (int(x), int(y)), im)
 
 WORM_PNG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "worm_panel.png")
-WORM_W, WORM_BOTTOM = 900, 220
+WORM_W, WORM_BOTTOM = 1030, 320   # guide Whop : pleine taille, bas-milieu, au-dessus de la zone légendes + pseudo
 def load_worm(spec):
     """Panneau officiel de la campagne Whop « GTA VI x worm » (PNG fourni, jamais retouché : mise à l'échelle
     uniforme seulement). Affiché sur toute la durée, en bas au centre, au-dessus de l'interface TikTok/Reels."""
@@ -818,7 +818,7 @@ def main():
         CARD_TOP, CARD_BOTTOM, CARD_SCALE, CAP_Y = 1110, 1470, 0.78, 935
     worm = load_worm(spec)
     if worm:      # campagne Whop worm : panneau en bas au centre, cartes et sous-titres remontés au-dessus
-        CARD_TOP, CARD_BOTTOM, CARD_SCALE, CAP_Y = 760, 1100, 0.74, 640
+        CARD_TOP, CARD_BOTTOM, CARD_SCALE, CAP_Y = 560, 960, 0.74, 450
     for s in segs:
         s["layers"] = build_card(s["card"], s["end"] - s["start"])
         s["panel"] = panel_for(s["layers"])
