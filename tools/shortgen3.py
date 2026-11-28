@@ -12,6 +12,8 @@ Spec :
   "source": "Source: ...",                      (haut de l'écran, 70 caractères max)
   "credit": "Footage: Rockstar Games",          (optionnel, affiché si "broll")
   "seed": 12,                                   (optionnel : musique)
+  "worm": true,                                 (optionnel : campagne Whop « GTA VI x worm » : panneau
+                                                 tools/assets/worm_panel.png en bas au centre toute la vidéo)
   "shot_len": 2.4,                              (optionnel : durée cible d'un plan, en s)
   "broll_auto": {"tags": ["city", "night"]},   (recommandé : le moteur choisit les plans dans broll_index.json
                                                  selon ces mots-clés ; plans violents et plans à texte exclus)
@@ -778,6 +780,20 @@ def paste_alpha(fr, im, x, y, alpha=1.0, scale=1.0):
         im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * alpha)))
     fr.paste(im, (int(x), int(y)), im)
 
+WORM_PNG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "worm_panel.png")
+WORM_W, WORM_BOTTOM = 900, 220
+def load_worm(spec):
+    """Panneau officiel de la campagne Whop « GTA VI x worm » (PNG fourni, jamais retouché : mise à l'échelle
+    uniforme seulement). Affiché sur toute la durée, en bas au centre, au-dessus de l'interface TikTok/Reels."""
+    if not (spec.get("worm") or os.environ.get("GTA6_WORM") == "1"):
+        return None
+    if not os.path.exists(WORM_PNG):
+        sys.exit(f"ERREUR : panneau worm absent ({WORM_PNG}). Rendu annulé : la campagne exige le panneau.")
+    im = Image.open(WORM_PNG).convert("RGBA")
+    h = round(im.height * WORM_W / im.width)
+    im = im.resize((WORM_W, h), Image.LANCZOS)
+    return im, ((W - WORM_W) // 2, H - h - WORM_BOTTOM)
+
 def main():
     spec_path = sys.argv[1]
     spec = json.load(open(spec_path))
@@ -800,6 +816,9 @@ def main():
     footage = True
     if footage:   # images réelles : cartes compactes en bas, sous-titres au centre, visages (haut-milieu) dégagés
         CARD_TOP, CARD_BOTTOM, CARD_SCALE, CAP_Y = 1110, 1470, 0.78, 935
+    worm = load_worm(spec)
+    if worm:      # campagne Whop worm : panneau en bas au centre, cartes et sous-titres remontés au-dessus
+        CARD_TOP, CARD_BOTTOM, CARD_SCALE, CAP_Y = 760, 1100, 0.74, 640
     for s in segs:
         s["layers"] = build_card(s["card"], s["end"] - s["start"])
         s["panel"] = panel_for(s["layers"])
@@ -857,6 +876,8 @@ def main():
             fr.paste(src_img, (X0 + 56, 272), src_img)
         if cred_img:
             fr.paste(cred_img, (X1 - cred_img.width, 200), cred_img)
+        if worm:
+            fr.paste(worm[0], worm[1], worm[0])
         return fr
 
     if "--frames" in sys.argv:
