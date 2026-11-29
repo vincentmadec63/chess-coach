@@ -1,0 +1,385 @@
+{
+ "out": "/root/gta6/2026-11-29/gta6_rockstar-union-vote-worm_2026-11-29.mp4",
+ "source": "Source: GamesRadar, gHacks, Yahoo News",
+ "seed": 77,
+ "worm": true,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "city",
+   "skyline",
+   "street",
+   "crowd",
+   "rooftop",
+   "day"
+  ]
+ },
+ "segments": [
+  {
+   "say": "{75%|Seventy-five percent} of Rockstar's {U.K.|U K} staff just voted no.",
+   "card": {
+    "type": "title",
+    "kicker": "Rockstar union vote",
+    "lines": [
+     {
+      "t": "STAFF SAID"
+     },
+     {
+      "t": "NO",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 479.1,
+     "d": 2.28,
+     "x": 0.55,
+     "tags": [
+      "city",
+      "day",
+      "vicecity",
+      "buildings"
+     ],
+     "q": 2,
+     "group": "EL-street",
+     "desc": "Immeubles de Vice City en plein jour"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 571.1,
+     "d": 1.58,
+     "x": 0.5,
+     "tags": [
+      "city",
+      "day",
+      "rooftop",
+      "aerial"
+     ],
+     "q": 2,
+     "group": "EL-montage",
+     "desc": "Toits de la ville"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Out_Now/GTAVI_Out_Now.mp4",
+     "t": 5.25,
+     "d": 1.45,
+     "x": 0.5,
+     "tags": [
+      "city",
+      "vicecity",
+      "day",
+      "crowd",
+      "pier"
+     ],
+     "q": 3,
+     "group": "ON",
+     "desc": "Jet\u00e9e et grande roue de Vice City"
+    }
+   ]
+  },
+  {
+   "say": "The vote? Whether Rockstar should formally recognize a union. The {IWGB|I W G B}.",
+   "card": {
+    "type": "title",
+    "kicker": "The question",
+    "lines": [
+     {
+      "t": "RECOGNIZE"
+     },
+     {
+      "t": "THE UNION?",
+      "c": "cyan"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 380.1,
+     "d": 2.38,
+     "x": 0.55,
+     "tags": [
+      "city",
+      "street",
+      "day",
+      "vicecity"
+     ],
+     "q": 2,
+     "group": "EL-street",
+     "desc": "Rue de Vice City, camions, passants"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1026.2,
+     "d": 3.7,
+     "x": 0.55,
+     "tags": [
+      "street",
+      "day",
+      "mural",
+      "vicecity",
+      "city"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Rue avec fresque color\u00e9e"
+    }
+   ]
+  },
+  {
+   "say": "Voting closed {Nov 26|November twenty-sixth}. One week after GTA 6 launched.",
+   "card": {
+    "type": "list",
+    "title": "Timeline",
+    "rows": [
+     {
+      "l": "Nov 19",
+      "r": "GTA 6 launch"
+     },
+     {
+      "l": "Nov 26",
+      "r": "Vote closes",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 519.2,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "city",
+      "day",
+      "vicecity",
+      "gameplay",
+      "downtown"
+     ],
+     "q": 3,
+     "group": "EL-drive",
+     "desc": "Conduite vers le centre-ville"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 539.1,
+     "d": 2.8,
+     "x": 0.45,
+     "tags": [
+      "city",
+      "bridge",
+      "day",
+      "stunt"
+     ],
+     "q": 2,
+     "group": "EL-montage",
+     "desc": "Pont et tours vus d'en bas"
+    }
+   ]
+  },
+  {
+   "say": "Over {1,500|fifteen hundred} {U.K.|U K} staff were on the ballot.",
+   "card": {
+    "type": "stat",
+    "kicker": "Rockstar UK",
+    "value": "1,500+",
+    "label": "staff on the ballot"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 645.1,
+     "d": 5.35,
+     "x": 0.5,
+     "tags": [
+      "rooftop",
+      "crowd",
+      "day"
+     ],
+     "q": 2,
+     "group": "EL-rooftop",
+     "desc": "Clients attabl\u00e9s sur le rooftop"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 573.1,
+     "d": 1.58,
+     "x": 0.5,
+     "tags": [
+      "rooftop",
+      "party",
+      "crowd",
+      "day"
+     ],
+     "q": 2,
+     "group": "EL-montage",
+     "desc": "F\u00eate sur un toit"
+    }
+   ]
+  },
+  {
+   "say": "Three in four said no! The union says it will keep organizing.",
+   "card": {
+    "type": "list",
+    "title": "The result",
+    "sub": "Union recognition",
+    "rows": [
+     {
+      "l": "Against",
+      "r": "75%",
+      "hl": true
+     },
+     {
+      "l": "For",
+      "r": "25%"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 985.2,
+     "d": 5.6,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "skyline",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-van",
+     "desc": "Van vers les tours et une arche"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1139.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "aerial",
+      "city",
+      "day",
+      "skydive"
+     ],
+     "q": 2,
+     "group": "EL-skydive",
+     "desc": "Chute libre, la ville vue d'en haut"
+    }
+   ]
+  },
+  {
+   "say": "Should game studios have unions? Tell me below. Follow for more GTA 6 news.",
+   "card": {
+    "type": "title",
+    "kicker": "Your call",
+    "lines": [
+     {
+      "t": "UNIONS IN"
+     },
+     {
+      "t": "GAMING?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 672.2,
+     "d": 3.6,
+     "x": 0.4,
+     "tags": [
+      "jason",
+      "rooftop",
+      "skyline",
+      "city",
+      "day"
+     ],
+     "q": 3,
+     "group": "EL-rooftop2",
+     "desc": "Jason serre la main d'un homme, skyline derri\u00e8re"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 55.25,
+     "d": 1.75,
+     "x": 0.3,
+     "tags": [
+      "beach",
+      "plane",
+      "crowd",
+      "day",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Plage bond\u00e9e, avion \u00e0 fum\u00e9e rose"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 767.0,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "palms",
+      "vicecity",
+      "gameplay",
+      "highway"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Autoroute bord\u00e9e de palmiers"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 985.2,
+   "d": 5.6,
+   "x": 0.5,
+   "tags": [
+    "car",
+    "driving",
+    "day",
+    "skyline",
+    "vicecity",
+    "gameplay"
+   ],
+   "q": 3,
+   "group": "EL-van",
+   "desc": "Van vers les tours et une arche"
+  },
+  "kicker": "ROCKSTAR UK",
+  "lines": [
+   "STAFF VOTED",
+   "NO UNION:sun"
+  ]
+ }
+}
