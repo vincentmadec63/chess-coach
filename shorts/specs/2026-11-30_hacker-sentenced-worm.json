@@ -1,0 +1,323 @@
+{
+ "out": "/root/gta6/2026-11-30-pm/gta6_hacker-sentenced-worm_2026-11-30.mp4",
+ "source": "Source: Yahoo News, Complex, Shacknews",
+ "seed": 131,
+ "worm": true,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "night",
+   "city",
+   "neon",
+   "nightlife",
+   "aerial"
+  ]
+ },
+ "segments": [
+  {
+   "say": "Seven years in prison. He walked free the same day.",
+   "card": {
+    "type": "title",
+    "kicker": "GTA 6 hacker",
+    "lines": [
+     {
+      "t": "7 YEARS."
+     },
+     {
+      "t": "FREE SAME DAY",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 18.0,
+     "d": 0.9,
+     "x": 0.5,
+     "tags": [
+      "city",
+      "night",
+      "aerial",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Vice City de nuit vue du ciel"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 64.05,
+     "d": 0.85,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "night"
+     ],
+     "q": 1,
+     "group": "LT",
+     "desc": "Feux arri\u00e8re de nuit"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 70.9,
+     "d": 1.1,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "night",
+      "road"
+     ],
+     "q": 2,
+     "group": "LT",
+     "desc": "Voiture de nuit, phares"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Out_Now/GTAVI_Out_Now.mp4",
+     "t": 3.05,
+     "d": 2.05,
+     "x": 0.4,
+     "tags": [
+      "nightlife",
+      "club",
+      "neon"
+     ],
+     "q": 2,
+     "group": "ON",
+     "desc": "Club n\u00e9on"
+    }
+   ]
+  },
+  {
+   "say": "He's the hacker behind the 2022 GTA 6 leak. He stole {90|ninety} clips of the game in development.",
+   "card": {
+    "type": "stat",
+    "kicker": "The 2022 leak",
+    "value": "90",
+    "label": "GTA 6 clips stolen"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1095.1,
+     "d": 8.8,
+     "x": 0.5,
+     "tags": [
+      "street",
+      "day",
+      "funny",
+      "phone",
+      "character"
+     ],
+     "q": 2,
+     "group": "EL-street2",
+     "desc": "Passants qui se filment au t\u00e9l\u00e9phone"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 11.95,
+     "d": 2.2,
+     "x": 0.6,
+     "tags": [
+      "jason",
+      "marina",
+      "day",
+      "phone"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Jason au t\u00e9l\u00e9phone sur la marina"
+    }
+   ]
+  },
+  {
+   "say": "He pleaded guilty three days before launch. Then on {Nov 23|November twenty-third}, a London court gave him seven years.",
+   "card": {
+    "type": "list",
+    "title": "The case",
+    "rows": [
+     {
+      "l": "2022",
+      "r": "Leak"
+     },
+     {
+      "l": "Nov 16",
+      "r": "Guilty plea"
+     },
+     {
+      "l": "Nov 19",
+      "r": "GTA 6 launch"
+     },
+     {
+      "l": "Nov 23",
+      "r": "7 years",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 514.6,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "city",
+      "day",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-drive",
+     "desc": "Conduite, palmiers et gratte-ciel"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 527.6,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "city",
+      "day",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-drive",
+     "desc": "Conduite en ville"
+    }
+   ]
+  },
+  {
+   "say": "Rockstar says the hack cost it over five million dollars! But his time in custody counted. So he left court free.",
+   "card": {
+    "type": "stat",
+    "kicker": "Rockstar's losses",
+    "value": "$5M+",
+    "label": "cost of the hack"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1176.1,
+     "d": 3.8,
+     "x": 0.5,
+     "tags": [
+      "jet",
+      "plane",
+      "night",
+      "luxury",
+      "airport"
+     ],
+     "q": 2,
+     "group": "EL-airport",
+     "desc": "Jet priv\u00e9 de nuit sur le tarmac"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1374.1,
+     "d": 3.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "party",
+      "club",
+      "neon"
+     ],
+     "q": 2,
+     "group": "EL-club2",
+     "desc": "Soir\u00e9e sous lumi\u00e8re bleue"
+    }
+   ]
+  },
+  {
+   "say": "Fair sentence, or way too soft? Tell me below. Follow for daily GTA 6 news.",
+   "card": {
+    "type": "title",
+    "kicker": "Your call",
+    "lines": [
+     {
+      "t": "FAIR OR"
+     },
+     {
+      "t": "TOO SOFT?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 588.3,
+     "d": 5.6,
+     "x": 0.45,
+     "tags": [
+      "jason",
+      "rooftop",
+      "city",
+      "day"
+     ],
+     "q": 2,
+     "group": "EL-rooftop",
+     "desc": "Jason arrive sur un rooftop ensoleill\u00e9"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 3.0,
+     "d": 3.9,
+     "x": 0.5,
+     "tags": [
+      "keys",
+      "marina",
+      "aerial",
+      "day",
+      "road",
+      "sign"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Panneau The Keys puis marina vue du ciel"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+   "t": 18.0,
+   "d": 0.9,
+   "x": 0.5,
+   "tags": [
+    "city",
+    "night",
+    "aerial",
+    "vicecity"
+   ],
+   "q": 3,
+   "group": "LT",
+   "desc": "Vice City de nuit vue du ciel"
+  },
+  "kicker": "GTA 6 HACKER",
+  "lines": [
+   "7 YEARS",
+   "FREE SAME DAY:sun"
+  ]
+ }
+}
