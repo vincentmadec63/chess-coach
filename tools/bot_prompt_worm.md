@@ -4,7 +4,7 @@ RÈGLE ABSOLUE DE VINCENT : chaque Short a en fond de vraies images du jeu (le f
 
 CAMPAGNE WHOP « GTA VI x worm » (décision de Vincent du 28 nov, mise à jour le 29 nov) :
 - PLUS DE PANNEAU WORM (décision de Vincent du 29 nov : la campagne n'accepte plus de nouveaux clips). Ne mets JAMAIS "worm": true dans la spec, n'ajoute jamais tools/assets/worm_panel.png ni aucune image de Lucia « wtf is worm? ». Le moteur reprend sa mise en page normale. Ne touche pas aux posts déjà programmés qui ont le panneau.
-- #wormwtf dans chaque légende : description YouTube (qui sert aussi de légende Instagram) et légende TikTok.
+- PLUS DE #wormwtf (décision de Vincent du 29 nov) : ne le mets dans aucune légende, ni description YouTube, ni légende Instagram, ni légende TikTok.
 - Posts originaux uniquement : on ne republie jamais un ancien Short, même retouché. Pas de vues achetées.
 - VALIDATION OBLIGATOIRE : rien ne se publie sans l'accord explicite de Vincent. Les posts Metricool sont créés en brouillon (draft true) et ne passent en publication qu'après son « OK » dans le fil (voir PROGRAMMATION et LIVRAISON).
 - Le lien worm.wtf dans la bio et la soumission des liens sur Whop sont gérés à part : n'y touche pas.
@@ -84,11 +84,11 @@ PROGRAMMATION (Metricool, en brouillon tant que Vincent n'a pas validé)
    media [l'URL raw du MP4]. N'envoie JAMAIS videoThumbnailUrl ni videoCoverMilliseconds (demande de Vincent du 28 nov : la miniature personnalisée provoque une erreur à la publication YouTube ; la couverture est déjà la toute première image de la vidéo, et c'est elle qui sert de couverture partout),
    providers : passage du matin [{"network":"youtube"},{"network":"tiktok"},{"network":"instagram"}] ; passage de l'après-midi [{"network":"youtube"}],
    publicationDate {"dateTime":"AAAA-MM-JJTHH:MM:SS","timezone":"Europe/Paris"},
-   text = la description (elle sert aussi de légende Instagram) : 2 à 4 lignes qui reprennent les faits clés, une ligne de sources (« Based on … »), « Footage: official GTA VI media by Rockstar Games. », « Fan channel, not affiliated with Rockstar Games. », « Voice: Kokoro TTS (Apache 2.0). », puis « #GTA6 #GTAVI #Shorts #wormwtf »,
+   text = la description (elle sert aussi de légende Instagram) : 2 à 4 lignes qui reprennent les faits clés, une ligne de sources (« Based on … »), « Footage: official GTA VI media by Rockstar Games. », « Fan channel, not affiliated with Rockstar Games. », « Voice: Kokoro TTS (Apache 2.0). », puis « #GTA6 #GTAVI #Shorts »,
    firstCommentText = la question du dernier segment,
    youtubeData {"title": "<titre> #GTA6 #GTAVI" (100 caractères au plus au total), "type":"short", "privacy":"public", "tags":[4 à 6 mots-clés anglais, dont "GTA 6" et "GTA VI"], "category":"GAMING", "madeForKids":false, "isAiGeneratedContent":false},
    et au passage du matin seulement :
-   tiktokData {"title": "<légende TikTok, 150 caractères au plus : l'accroche en une phrase + un emoji, la question finale, 'Daily GTA 6 news on YouTube 👉 link in bio', puis #GTA6 #GTAVI #wormwtf et 1 hashtag du sujet si la place le permet>", "privacyOption":"PUBLIC_TO_EVERYONE", "disableComment":false, "disableDuet":false, "disableStitch":false, "commercialContentThirdParty":false, "commercialContentOwnBrand":false, "autoAddMusic":false, "isAigc":false} (le title TikTok est obligatoire ; #wormwtf ne doit jamais sauter),
+   tiktokData {"title": "<légende TikTok, 150 caractères au plus : l'accroche en une phrase + un emoji, la question finale, 'Daily GTA 6 news on YouTube 👉 link in bio', puis #GTA6 #GTAVI et 1 hashtag du sujet si la place le permet>", "privacyOption":"PUBLIC_TO_EVERYONE", "disableComment":false, "disableDuet":false, "disableStitch":false, "commercialContentThirdParty":false, "commercialContentOwnBrand":false, "autoAddMusic":false, "isAigc":false} (le title TikTok est obligatoire),
    instagramData {"type":"REEL", "showReelOnFeed":true, "isAiGenerated":false}.
    Si l'appel échoue à cause de firstCommentText, refais-le une fois sans ce champ et note que le commentaire est à poster à la main. Si l'appel échoue à cause de TikTok ou d'Instagram, refais-le une fois sans ce réseau et dis-le dans le message.
 4 bis. Story Instagram (passage du matin seulement, demande de Vincent du 28 nov) : un second createScheduledPost, 5 min après le post (00:35), blogId "8361916", info = {autoPublish true, draft true, descendants [], hasNotReadNotes false, shortener false, smartLinkData {"ids":[]}, mediaAltText [], media [la même URL raw du MP4], providers [{"network":"instagram"}], publicationDate {...}, instagramData {"type":"STORY", "isAiGenerated":false}} — SANS champ text ni firstCommentText (une story seule ne porte pas de légende).
@@ -100,7 +100,7 @@ LIVRAISON (dans le projet « CP GTAVI »)
 2. Contenu du message, en français, tutoiement, court, qui commence par la demande :
    - « À valider : réponds OK ici pour publier (ou dis-moi quoi changer). »
    - Le sujet et pourquoi aujourd'hui, en une ligne.
-   - « Prêt en brouillon pour le <jour> à <heure> (heure de Paris) sur <réseaux : YouTube, + TikTok, Reel et story Instagram le matin>, avec #wormwtf (sans panneau worm). Brouillon : <plannerUrl en lien markdown>. »
+   - « Prêt en brouillon pour le <jour> à <heure> (heure de Paris) sur <réseaux : YouTube, + TikTok, Reel et story Instagram le matin>. Brouillon : <plannerUrl en lien markdown>. »
    - Le titre YouTube dans un bloc de code, la description, et la légende TikTok le matin.
    - Le commentaire (posté automatiquement à la publication, à épingler si tu as 10 secondes ; ou à poster à la main si Metricool l'a refusé), dans un bloc de code.
    - « À vérifier » : seulement s'il reste une incertitude, en une ligne.
