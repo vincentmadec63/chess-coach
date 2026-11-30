@@ -1,0 +1,330 @@
+{
+ "out": "/root/gta6/2026-11-30/gta6_album-billboard-no1_2026-11-30.mp4",
+ "source": "Source: Billboard/Luminate via Complex, Inquisitr",
+ "seed": 214,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "nightlife",
+   "club",
+   "neon",
+   "party",
+   "night"
+  ]
+ },
+ "segments": [
+  {
+   "say": "GTA 6: The Album just hit number one in America!",
+   "card": {
+    "type": "title",
+    "kicker": "GTA 6: The Album",
+    "lines": [
+     {
+      "t": "NO. 1"
+     },
+     {
+      "t": "IN AMERICA",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1214.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "city",
+      "night",
+      "neon",
+      "skyscraper",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "EL-night1",
+     "desc": "Gratte-ciel au n\u00e9on rose"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1226.1,
+     "d": 2.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "club",
+      "party",
+      "neon",
+      "night"
+     ],
+     "q": 3,
+     "group": "EL-night2",
+     "desc": "Foule qui danse dans un club"
+    }
+   ]
+  },
+  {
+   "say": "Vinyl alone sold {57,000|fifty-seven thousand} copies. Streams topped eighty million.",
+   "card": {
+    "type": "list",
+    "title": "First week in the U.S.",
+    "rows": [
+     {
+      "l": "Album sales",
+      "r": "85K"
+     },
+     {
+      "l": "Vinyl",
+      "r": "57K",
+      "hl": true
+     },
+     {
+      "l": "Streams",
+      "r": "80.8M"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1108.62,
+     "d": 2.13,
+     "x": 0.5,
+     "tags": [
+      "beach",
+      "crowd",
+      "day",
+      "vicecity",
+      "umbrellas"
+     ],
+     "q": 3,
+     "group": "EL-beach",
+     "desc": "Plage bond\u00e9e, parasols jaunes"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1049.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "kayak",
+      "city",
+      "skyline",
+      "day"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Kayak sur un canal, skyline"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 992.2,
+     "d": 6.6,
+     "x": 0.5,
+     "tags": [
+      "aerial",
+      "city",
+      "skyline",
+      "day",
+      "water",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "EL-aerial",
+     "desc": "Vice City vue du ciel, chauss\u00e9e et baie"
+    }
+   ]
+  },
+  {
+   "say": "No video game soundtrack ever topped the {Billboard 200|Billboard two hundred}. Until now.",
+   "card": {
+    "type": "title",
+    "kicker": "Billboard 200",
+    "lines": [
+     {
+      "t": "FIRST EVER"
+     },
+     {
+      "t": "GAME ALBUM",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1233.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "night",
+      "aerial",
+      "neon",
+      "city"
+     ],
+     "q": 2,
+     "group": "EL-night2",
+     "desc": "La ville de nuit vue d'en haut, n\u00e9on arc-en-ciel"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1243.1,
+     "d": 9.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "night",
+      "neon",
+      "club"
+     ],
+     "q": 2,
+     "group": "EL-club",
+     "desc": "Entr\u00e9e d'un club, n\u00e9ons"
+    }
+   ]
+  },
+  {
+   "say": "The total? {165,000|One hundred sixty-five thousand} units in one week!",
+   "card": {
+    "type": "stat",
+    "kicker": "Week ending Nov 26",
+    "value": "165K",
+    "label": "album units"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 606.1,
+     "d": 13.5,
+     "x": 0.45,
+     "tags": [
+      "rooftop",
+      "party",
+      "crowd",
+      "day"
+     ],
+     "q": 2,
+     "group": "EL-rooftop",
+     "desc": "Terrasse bond\u00e9e, ballons"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 594.1,
+     "d": 5.8,
+     "x": 0.45,
+     "tags": [
+      "jason",
+      "rooftop",
+      "city",
+      "day",
+      "party",
+      "crowd",
+      "skyline"
+     ],
+     "q": 3,
+     "group": "EL-rooftop",
+     "desc": "Jason sur le rooftop, skyline de Vice City"
+    }
+   ]
+  },
+  {
+   "say": "Would you buy a game soundtrack on vinyl? Follow for daily GTA 6 news.",
+   "card": {
+    "type": "title",
+    "kicker": "Your call",
+    "lines": [
+     {
+      "t": "BUY IT"
+     },
+     {
+      "t": "ON VINYL?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 67.1,
+     "d": 1.4,
+     "x": 0.55,
+     "tags": [
+      "couple",
+      "romance",
+      "sunset"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Jason et Lucia enlac\u00e9s au coucher du soleil"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1045.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "jetski",
+      "sunset",
+      "boat"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Jet-ski au coucher du soleil"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1207.1,
+     "d": 5.8,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "night",
+      "skyline",
+      "city"
+     ],
+     "q": 2,
+     "group": "EL-night1",
+     "desc": "4x4 vers la skyline illumin\u00e9e"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 1226.1,
+   "d": 2.8,
+   "x": 0.5,
+   "tags": [
+    "nightlife",
+    "club",
+    "party",
+    "neon",
+    "night"
+   ],
+   "q": 3,
+   "group": "EL-night2",
+   "desc": "Foule qui danse dans un club"
+  },
+  "kicker": "Billboard 200",
+  "lines": [
+   "GTA 6 ALBUM",
+   "HITS NO. 1:sun"
+  ]
+ }
+}
