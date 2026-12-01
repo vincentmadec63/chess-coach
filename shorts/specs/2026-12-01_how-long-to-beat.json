@@ -1,0 +1,379 @@
+{
+ "out": "/root/gta6/2026-12-01-pm/gta6_how-long-to-beat_2026-12-01.mp4",
+ "source": "Source: NYT via TechRadar, HowLongToBeat, guides (est.)",
+ "seed": 941,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "aerial",
+   "skyline",
+   "nature",
+   "water",
+   "beach"
+  ]
+ },
+ "segments": [
+  {
+   "say": "GTA 6 is way longer than GTA 5.",
+   "card": {
+    "type": "title",
+    "kicker": "Time to beat",
+    "lines": [
+     {
+      "t": "HOW LONG"
+     },
+     {
+      "t": "IS GTA 6?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 992.2,
+     "d": 6.6,
+     "x": 0.5,
+     "tags": [
+      "aerial",
+      "city",
+      "skyline",
+      "day",
+      "water",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "EL-aerial",
+     "desc": "Vice City vue du ciel, chauss\u00e9e et baie"
+    }
+   ]
+  },
+  {
+   "say": "GTA 5's story? About thirty hours. Red Dead 2? Around fifty.",
+   "card": {
+    "type": "list",
+    "title": "Story length",
+    "sub": "average players, est.",
+    "rows": [
+     {
+      "l": "GTA 5",
+      "r": "~30 h"
+     },
+     {
+      "l": "Red Dead 2",
+      "r": "~50 h"
+     },
+     {
+      "l": "GTA 6",
+      "r": "?",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1128.1,
+     "d": 4.8,
+     "x": 0.5,
+     "tags": [
+      "skydive",
+      "aerial",
+      "city",
+      "skyline",
+      "day",
+      "vicecity",
+      "stunt"
+     ],
+     "q": 3,
+     "group": "EL-skydive",
+     "desc": "Saut en chute libre au-dessus de Vice City"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1133.1,
+     "d": 5.55,
+     "x": 0.5,
+     "tags": [
+      "parachute",
+      "aerial",
+      "city",
+      "skyline",
+      "day",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "EL-skydive",
+     "desc": "Parachute au-dessus de la ville"
+    }
+   ]
+  },
+  {
+   "say": "Early GTA 6 players? About fifty hours. Story only.",
+   "card": {
+    "type": "stat",
+    "kicker": "Early player data",
+    "value": "~50 H",
+    "label": "main story, est."
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1030.1,
+     "d": 2.8,
+     "x": 0.5,
+     "tags": [
+      "swamp",
+      "nature",
+      "boat",
+      "airboat",
+      "day",
+      "water"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Hydroglisseur dans le marais"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1036.1,
+     "d": 2.45,
+     "x": 0.5,
+     "tags": [
+      "underwater",
+      "water",
+      "diving",
+      "nature"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Plong\u00e9e dans une grotte sous-marine"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1042.35,
+     "d": 2.4,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "beach",
+      "keys",
+      "day",
+      "swim"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Plongeon depuis un ponton dans la mer"
+    }
+   ]
+  },
+  {
+   "say": "A Rockstar North boss timed his own run. Eighty hours!",
+   "card": {
+    "type": "stat",
+    "kicker": "Rockstar lead's playthrough",
+    "value": "80 H",
+    "label": "story + some side goals"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1013.35,
+     "d": 3.4,
+     "x": 0.45,
+     "tags": [
+      "jason",
+      "lucia",
+      "couple",
+      "day",
+      "street"
+     ],
+     "q": 3,
+     "group": "EL-van2",
+     "desc": "Jason et Lucia c\u00f4te \u00e0 c\u00f4te dans la rue"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 594.1,
+     "d": 5.8,
+     "x": 0.45,
+     "tags": [
+      "jason",
+      "rooftop",
+      "city",
+      "day",
+      "party",
+      "crowd",
+      "skyline"
+     ],
+     "q": 3,
+     "group": "EL-rooftop",
+     "desc": "Jason sur le rooftop, skyline de Vice City"
+    }
+   ]
+  },
+  {
+   "say": "Want one hundred percent? Guides say about two hundred hours.",
+   "card": {
+    "type": "stat",
+    "kicker": "100% completion",
+    "value": "~200 H",
+    "label": "guide estimates"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1115.1,
+     "d": 3.8,
+     "x": 0.5,
+     "tags": [
+      "bike",
+      "dirtbike",
+      "offroad",
+      "nature",
+      "day",
+      "hills"
+     ],
+     "q": 3,
+     "group": "EL-montage3",
+     "desc": "Moto-cross sur un chemin de terre"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1045.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "jetski",
+      "sunset",
+      "boat"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Jet-ski au coucher du soleil"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1049.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "kayak",
+      "city",
+      "skyline",
+      "day"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Kayak sur un canal, skyline"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1108.62,
+     "d": 2.13,
+     "x": 0.5,
+     "tags": [
+      "beach",
+      "crowd",
+      "day",
+      "vicecity",
+      "umbrellas"
+     ],
+     "q": 3,
+     "group": "EL-beach",
+     "desc": "Plage bond\u00e9e, parasols jaunes"
+    }
+   ]
+  },
+  {
+   "say": "How many hours are you in? Follow for daily GTA 6 news.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "HOW MANY"
+     },
+     {
+      "t": "HOURS IN?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 745.1,
+     "d": 4.8,
+     "x": 0.55,
+     "tags": [
+      "city",
+      "skyline",
+      "aerial",
+      "day",
+      "vicecity",
+      "helicopter"
+     ],
+     "q": 3,
+     "group": "EL-overlook",
+     "desc": "Panorama de Vice City, h\u00e9licopt\u00e8re"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1233.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "night",
+      "aerial",
+      "neon",
+      "city"
+     ],
+     "q": 2,
+     "group": "EL-night2",
+     "desc": "La ville de nuit vue d'en haut, n\u00e9on arc-en-ciel"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 992.2,
+   "d": 6.6,
+   "x": 0.5,
+   "tags": [
+    "aerial",
+    "city",
+    "skyline",
+    "day",
+    "water",
+    "vicecity"
+   ],
+   "q": 3,
+   "group": "EL-aerial",
+   "desc": "Vice City vue du ciel, chauss\u00e9e et baie"
+  },
+  "kicker": "TIME TO BEAT",
+  "lines": [
+   "HOW LONG",
+   "IS GTA 6?:sun"
+  ]
+ }
+}
