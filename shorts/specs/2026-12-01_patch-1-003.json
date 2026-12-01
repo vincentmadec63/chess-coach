@@ -1,0 +1,384 @@
+{
+ "out": "/root/gta6/2026-12-01/gta6_patch-1-003_2026-12-01.mp4",
+ "source": "Source: Rockstar notes via Push Square, Insider Gaming",
+ "seed": 307,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "car",
+   "driving",
+   "gameplay",
+   "city",
+   "day"
+  ]
+ },
+ "segments": [
+  {
+   "say": "GTA 6 just dropped a patch with zero new features.",
+   "card": {
+    "type": "title",
+    "kicker": "GTA 6 update",
+    "lines": [
+     {
+      "t": "ZERO NEW"
+     },
+     {
+      "t": "FEATURES",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 506.2,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "city",
+      "day",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-drive",
+     "desc": "Conduite en d\u00e9capotable dans Vice City"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 510.4,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "city",
+      "day",
+      "vicecity",
+      "gameplay",
+      "traffic"
+     ],
+     "q": 3,
+     "group": "EL-drive",
+     "desc": "Conduite, circulation"
+    }
+   ]
+  },
+  {
+   "say": "Update {1.003|one point oh oh three} landed {Nov 30|November thirtieth}. PS5 and Xbox both got it.",
+   "card": {
+    "type": "stat",
+    "kicker": "Out now",
+    "value": "1.003",
+    "label": "PS5 & Xbox Series X|S"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 754.4,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "palms",
+      "sun",
+      "vicecity",
+      "gameplay",
+      "highway"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Autoroute sous les palmiers, contre-jour"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 762.8,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "palms",
+      "sun",
+      "vicecity",
+      "gameplay",
+      "highway"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Autoroute, soleil entre les palmiers"
+    }
+   ]
+  },
+  {
+   "say": "Missions that wouldn't start? Fixed. Crashes and black screens? Fixed.",
+   "card": {
+    "type": "list",
+    "title": "What got fixed",
+    "rows": [
+     {
+      "l": "Stuck missions",
+      "r": "FIXED",
+      "hl": true
+     },
+     {
+      "l": "Crashes",
+      "r": "FIXED"
+     },
+     {
+      "l": "Black screens",
+      "r": "FIXED"
+     },
+     {
+      "l": "GPS & weather",
+      "r": "FIXED"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 917.2,
+     "d": 5.6,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "city",
+      "gameplay"
+     ],
+     "q": 2,
+     "group": "EL-getaway",
+     "desc": "Berline qui sort d'un parking, rue ensoleill\u00e9e"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 923.2,
+     "d": 5.6,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "city",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 2,
+     "group": "EL-getaway",
+     "desc": "Conduite dans les rues"
+    }
+   ]
+  },
+  {
+   "say": "Even fishing and mini golf got repairs. Xbox frame rate too.",
+   "card": {
+    "type": "title",
+    "kicker": "Even the side stuff",
+    "lines": [
+     {
+      "t": "FISHING"
+     },
+     {
+      "t": "MINI GOLF",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1042.35,
+     "d": 2.4,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "beach",
+      "keys",
+      "day",
+      "swim"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Plongeon depuis un ponton dans la mer"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1030.1,
+     "d": 2.8,
+     "x": 0.5,
+     "tags": [
+      "swamp",
+      "nature",
+      "boat",
+      "airboat",
+      "day",
+      "water"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Hydroglisseur dans le marais"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1045.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "jetski",
+      "sunset",
+      "boat"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Jet-ski au coucher du soleil"
+    }
+   ]
+  },
+  {
+   "say": "The total? Over one hundred fixes!",
+   "card": {
+    "type": "stat",
+    "kicker": "Patch 1.003",
+    "value": "100+",
+    "label": "fixes in one update"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 775.4,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "skyline",
+      "downtown",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "\u00c9changeur et gratte-ciel"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 779.6,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "skyline",
+      "downtown",
+      "vicecity",
+      "gameplay",
+      "sun"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Gratte-ciel en contre-jour"
+    }
+   ]
+  },
+  {
+   "say": "Did a bug ever block your game? Follow for daily GTA 6 news.",
+   "card": {
+    "type": "title",
+    "kicker": "Your turn",
+    "lines": [
+     {
+      "t": "DID A BUG"
+     },
+     {
+      "t": "BLOCK YOU?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 594.1,
+     "d": 5.8,
+     "x": 0.45,
+     "tags": [
+      "jason",
+      "rooftop",
+      "city",
+      "day",
+      "party",
+      "crowd",
+      "skyline"
+     ],
+     "q": 3,
+     "group": "EL-rooftop",
+     "desc": "Jason sur le rooftop, skyline de Vice City"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 67.1,
+     "d": 1.4,
+     "x": 0.55,
+     "tags": [
+      "couple",
+      "romance",
+      "sunset"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Jason et Lucia enlac\u00e9s au coucher du soleil"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 762.8,
+   "d": 4.0,
+   "x": 0.5,
+   "tags": [
+    "car",
+    "driving",
+    "day",
+    "palms",
+    "sun",
+    "vicecity",
+    "gameplay",
+    "highway"
+   ],
+   "q": 3,
+   "group": "EL-drive2",
+   "desc": "Autoroute, soleil entre les palmiers"
+  },
+  "kicker": "GTA 6 UPDATE",
+  "lines": [
+   "PATCH 1.003",
+   "100+ FIXES:sun"
+  ]
+ }
+}
