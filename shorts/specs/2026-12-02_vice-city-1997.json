@@ -1,0 +1,453 @@
+{
+ "seed": 411,
+ "source": "Source: Rockstar Games release history",
+ "broll_auto": {
+  "tags": [
+   "vicecity",
+   "city",
+   "neon",
+   "night",
+   "skyline"
+  ]
+ },
+ "cover": {
+  "kicker": "GTA HISTORY",
+  "lines": [
+   "VICE CITY",
+   "IS 29:sun"
+  ],
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 992.2,
+   "d": 6.6,
+   "x": 0.5,
+   "tags": [
+    "aerial",
+    "city",
+    "skyline",
+    "day",
+    "water",
+    "vicecity"
+   ],
+   "q": 3,
+   "group": "EL-aerial",
+   "desc": "Vice City vue du ciel, chauss\u00e9e et baie"
+  }
+ },
+ "segments": [
+  {
+   "say": "Vice City is older than GTA 3.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "OLDER THAN"
+     },
+     {
+      "t": "GTA 3",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1128.1,
+     "d": 4.8,
+     "x": 0.5,
+     "tags": [
+      "skydive",
+      "aerial",
+      "city",
+      "skyline",
+      "day",
+      "vicecity",
+      "stunt"
+     ],
+     "q": 3,
+     "group": "EL-skydive",
+     "desc": "Saut en chute libre au-dessus de Vice City"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 745.1,
+     "d": 4.8,
+     "x": 0.55,
+     "tags": [
+      "city",
+      "skyline",
+      "aerial",
+      "day",
+      "vicecity",
+      "helicopter"
+     ],
+     "q": 3,
+     "group": "EL-overlook",
+     "desc": "Panorama de Vice City, h\u00e9licopt\u00e8re"
+    }
+   ]
+  },
+  {
+   "say": "It first showed up in {1997|nineteen ninety-seven}. In the very first Grand Theft Auto.",
+   "card": {
+    "type": "stat",
+    "value": "1997",
+    "label": "the very first GTA",
+    "kicker": "Debut"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Out_Now/GTAVI_Out_Now.mp4",
+     "t": 19.1,
+     "d": 0.8,
+     "x": 0.5,
+     "tags": [
+      "city",
+      "night",
+      "car",
+      "neon"
+     ],
+     "q": 2,
+     "group": "ON",
+     "desc": "Rue de nuit, n\u00e9ons et voitures"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1214.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "city",
+      "night",
+      "neon",
+      "skyscraper",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "EL-night1",
+     "desc": "Gratte-ciel au n\u00e9on rose"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1119.35,
+     "d": 2.9,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "night",
+      "city",
+      "neon"
+     ],
+     "q": 2,
+     "group": "EL-montage3",
+     "desc": "Conduite de nuit en ville"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 542.1,
+     "d": 1.8,
+     "x": 0.45,
+     "tags": [
+      "night",
+      "city",
+      "car",
+      "neon"
+     ],
+     "q": 2,
+     "group": "EL-montage",
+     "desc": "Rue de nuit, voiture rouge"
+    }
+   ]
+  },
+  {
+   "say": "Back then it was one of three cities. Liberty City. San Andreas. And Vice City.",
+   "card": {
+    "type": "list",
+    "title": "GTA 1 cities",
+    "rows": [
+     {
+      "l": "Liberty City",
+      "r": "New York"
+     },
+     {
+      "l": "San Andreas",
+      "r": "San Francisco"
+     },
+     {
+      "l": "Vice City",
+      "r": "Miami",
+      "hl": true
+     }
+    ],
+    "sub": "1997, inspired by"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1026.2,
+     "d": 3.7,
+     "x": 0.55,
+     "tags": [
+      "street",
+      "day",
+      "mural",
+      "vicecity",
+      "city"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Rue avec fresque color\u00e9e"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 380.1,
+     "d": 2.38,
+     "x": 0.55,
+     "tags": [
+      "city",
+      "street",
+      "day",
+      "vicecity"
+     ],
+     "q": 2,
+     "group": "EL-street",
+     "desc": "Rue de Vice City, camions, passants"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 26.45,
+     "d": 1.3,
+     "x": 0.35,
+     "tags": [
+      "couple",
+      "lucia",
+      "jason",
+      "car",
+      "city",
+      "day"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Lucia et Jason en d\u00e9capotable"
+    }
+   ]
+  },
+  {
+   "say": "Then came the eighties. Vice City in {2002|two thousand two}. Vice City Stories in {2006|two thousand six}.",
+   "card": {
+    "type": "list",
+    "title": "Every visit",
+    "rows": [
+     {
+      "l": "1997",
+      "r": "GTA"
+     },
+     {
+      "l": "2002",
+      "r": "Vice City"
+     },
+     {
+      "l": "2006",
+      "r": "VC Stories"
+     },
+     {
+      "l": "2026",
+      "r": "GTA 6",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 38.05,
+     "d": 0.9,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "club",
+      "neon"
+     ],
+     "q": 2,
+     "group": "LT",
+     "desc": "Club rouge, bras lev\u00e9s"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1226.1,
+     "d": 2.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "club",
+      "party",
+      "neon",
+      "night"
+     ],
+     "q": 3,
+     "group": "EL-night2",
+     "desc": "Foule qui danse dans un club"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1059.1,
+     "d": 2.55,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "club",
+      "night",
+      "neon"
+     ],
+     "q": 2,
+     "group": "EL-montage2",
+     "desc": "Piste de danse d'un club"
+    }
+   ]
+  },
+  {
+   "say": "Now it's back in GTA 6. Twenty-nine years after its debut!",
+   "card": {
+    "type": "stat",
+    "value": "29 YRS",
+    "label": "from debut to GTA 6"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 63.2,
+     "d": 0.8,
+     "x": 0.8,
+     "tags": [
+      "lucia",
+      "sunset",
+      "city"
+     ],
+     "q": 2,
+     "group": "LT",
+     "desc": "Lucia sur un toit au coucher du soleil"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 935.2,
+     "d": 5.6,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "city",
+      "vicecity",
+      "gameplay",
+      "palms"
+     ],
+     "q": 2,
+     "group": "EL-getaway",
+     "desc": "Conduite, palmiers"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 979.2,
+     "d": 5.6,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "neighborhood",
+      "vicecity",
+      "gameplay",
+      "palms"
+     ],
+     "q": 2,
+     "group": "EL-van",
+     "desc": "Van dans un quartier r\u00e9sidentiel"
+    }
+   ]
+  },
+  {
+   "say": "Which Vice City is your favorite? Drop the year below.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "YOUR FAVORITE"
+     },
+     {
+      "t": "VICE CITY?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1233.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "night",
+      "aerial",
+      "neon",
+      "city"
+     ],
+     "q": 2,
+     "group": "EL-night2",
+     "desc": "La ville de nuit vue d'en haut, n\u00e9on arc-en-ciel"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 18.0,
+     "d": 0.9,
+     "x": 0.5,
+     "tags": [
+      "city",
+      "night",
+      "aerial",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Vice City de nuit vue du ciel"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1243.1,
+     "d": 9.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "night",
+      "neon",
+      "club"
+     ],
+     "q": 2,
+     "group": "EL-club",
+     "desc": "Entr\u00e9e d'un club, n\u00e9ons"
+    }
+   ]
+  }
+ ],
+ "out": "/home/user/gta6/2026-12-02_vice-city-1997/gta6_2026-12-02_vice-city-1997.mp4",
+ "shot_len": 3
+}

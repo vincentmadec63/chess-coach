@@ -1,0 +1,409 @@
+{
+ "seed": 977,
+ "source": "Source: Rockstar Games; real-world links: Game Informer",
+ "broll_auto": {
+  "tags": [
+   "keys",
+   "swamp",
+   "beach",
+   "nature",
+   "vicecity"
+  ]
+ },
+ "cover": {
+  "kicker": "GTA 6 MAP",
+  "lines": [
+   "THE REAL",
+   "LEONIDA:sun"
+  ],
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 535.8,
+   "d": 2.9,
+   "x": 0.5,
+   "tags": [
+    "car",
+    "driving",
+    "day",
+    "bridge",
+    "water",
+    "vicecity",
+    "gameplay"
+   ],
+   "q": 3,
+   "group": "EL-drive",
+   "desc": "D\u00e9capotable sur une chauss\u00e9e au-dessus de l'eau"
+  }
+ },
+ "segments": [
+  {
+   "say": "Leonida isn't Florida. But it's very close.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "NOT FLORIDA"
+     },
+     {
+      "t": "ALMOST",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#Places/Leonida Keys/Leonida_Keys_01.jpg",
+     "x0": 0.3,
+     "x1": 0.6,
+     "tags": [
+      "places",
+      "keys",
+      "beach",
+      "water"
+     ],
+     "q": 1,
+     "group": "place-leonida-keys",
+     "desc": "Places/Leonida Keys/Leonida_Keys_01.jpg"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 14.25,
+     "d": 0.85,
+     "x": 0.4,
+     "tags": [
+      "keys",
+      "water",
+      "plane",
+      "day"
+     ],
+     "q": 2,
+     "group": "LT",
+     "desc": "Hydravion sur l'eau turquoise"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1042.35,
+     "d": 2.4,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "beach",
+      "keys",
+      "day",
+      "swim"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Plongeon depuis un ponton dans la mer"
+    }
+   ]
+  },
+  {
+   "say": "Vice City is Rockstar's Miami. The Leonida Keys? The Florida Keys.",
+   "card": {
+    "type": "list",
+    "title": "Leonida vs Florida",
+    "rows": [
+     {
+      "l": "Vice City",
+      "r": "Miami"
+     },
+     {
+      "l": "Leonida Keys",
+      "r": "Florida Keys"
+     },
+     {
+      "l": "Grassrivers",
+      "r": "Everglades",
+      "hl": true
+     }
+    ],
+    "sub": "inspired by"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 775.4,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "skyline",
+      "downtown",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "\u00c9changeur et gratte-ciel"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 985.2,
+     "d": 5.6,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "skyline",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-van",
+     "desc": "Van vers les tours et une arche"
+    }
+   ]
+  },
+  {
+   "say": "Grassrivers is the wetland. Think airboats and gators.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "GRASSRIVERS"
+     },
+     {
+      "t": "WETLANDS",
+      "c": "cyan"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#Places/Grassrivers/Grassrivers_04.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "places",
+      "swamp",
+      "nature",
+      "wildlife"
+     ],
+     "q": 1,
+     "group": "place-grassrivers",
+     "desc": "Places/Grassrivers/Grassrivers_04.jpg"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1030.1,
+     "d": 2.8,
+     "x": 0.5,
+     "tags": [
+      "swamp",
+      "nature",
+      "boat",
+      "airboat",
+      "day",
+      "water"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Hydroglisseur dans le marais"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 468.1,
+     "d": 2.45,
+     "x": 0.5,
+     "tags": [
+      "wildlife",
+      "funny",
+      "ingame"
+     ],
+     "q": 2,
+     "group": "EL-tv",
+     "desc": "Gros plan de cerfs-lapins (t\u00e9l\u00e9 du jeu)"
+    }
+   ]
+  },
+  {
+   "say": "Then three more. A forgotten coast town. An industrial heartland. A national park.",
+   "card": {
+    "type": "list",
+    "title": "And also",
+    "rows": [
+     {
+      "l": "Port Gellhorn",
+      "r": "coast"
+     },
+     {
+      "l": "Ambrosia",
+      "r": "industry"
+     },
+     {
+      "l": "Mount Kalaga",
+      "r": "park"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#Places/Port Gellhorn/Port_Gellhorn_01.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "places",
+      "town",
+      "coast"
+     ],
+     "q": 1,
+     "group": "place-port-gellhorn",
+     "desc": "Places/Port Gellhorn/Port_Gellhorn_01.jpg"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#Places/Ambrosia/Ambrosia_01.jpg",
+     "x0": 0.3,
+     "x1": 0.6,
+     "tags": [
+      "places",
+      "town",
+      "rural"
+     ],
+     "q": 1,
+     "group": "place-ambrosia",
+     "desc": "Places/Ambrosia/Ambrosia_01.jpg"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#Places/Mount Kalaga National Park/Mount_Kalaga_National_Park_01.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "places",
+      "nature",
+      "mountain",
+      "forest"
+     ],
+     "q": 1,
+     "group": "place-mount-kalaga-national-park",
+     "desc": "Places/Mount Kalaga National Park/Mount_Kalaga_National_Park_01.jpg"
+    }
+   ]
+  },
+  {
+   "say": "That's six regions in one state!",
+   "card": {
+    "type": "stat",
+    "value": "6",
+    "label": "regions in Leonida"
+   },
+   "shots": [
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#Places/Mount Kalaga National Park/Mount_Kalaga_National_Park_04.jpg",
+     "x0": 0.3,
+     "x1": 0.6,
+     "tags": [
+      "places",
+      "nature",
+      "mountain",
+      "forest"
+     ],
+     "q": 1,
+     "group": "place-mount-kalaga-national-park",
+     "desc": "Places/Mount Kalaga National Park/Mount_Kalaga_National_Park_04.jpg"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#Places/Grassrivers/Grassrivers_03.jpg",
+     "x0": 0.3,
+     "x1": 0.6,
+     "tags": [
+      "places",
+      "swamp",
+      "nature",
+      "wildlife"
+     ],
+     "q": 1,
+     "group": "place-grassrivers",
+     "desc": "Places/Grassrivers/Grassrivers_03.jpg"
+    }
+   ]
+  },
+  {
+   "say": "Which region are you exploring first? Tell me below.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "WHERE"
+     },
+     {
+      "t": "FIRST?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 762.8,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "palms",
+      "sun",
+      "vicecity",
+      "gameplay",
+      "highway"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Autoroute, soleil entre les palmiers"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 63.2,
+     "d": 0.8,
+     "x": 0.8,
+     "tags": [
+      "lucia",
+      "sunset",
+      "city"
+     ],
+     "q": 2,
+     "group": "LT",
+     "desc": "Lucia sur un toit au coucher du soleil"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1045.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "jetski",
+      "sunset",
+      "boat"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Jet-ski au coucher du soleil"
+    }
+   ]
+  }
+ ],
+ "out": "/home/user/gta6/2026-12-05_leonida-map/gta6_2026-12-05_leonida-map.mp4",
+ "shot_len": 3
+}

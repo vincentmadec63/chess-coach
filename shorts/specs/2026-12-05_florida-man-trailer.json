@@ -1,0 +1,412 @@
+{
+ "seed": 1083,
+ "source": "Source: PC Gamer, Sportskeeda; not confirmed by Rockstar",
+ "broll_auto": {
+  "tags": [
+   "funny",
+   "ingame",
+   "wildlife",
+   "beach"
+  ]
+ },
+ "cover": {
+  "kicker": "GTA 6 TRAILER",
+  "lines": [
+   "FLORIDA MAN",
+   "ENERGY:sun"
+  ],
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 606.1,
+   "d": 13.5,
+   "x": 0.45,
+   "tags": [
+    "rooftop",
+    "party",
+    "crowd",
+    "day"
+   ],
+   "q": 2,
+   "group": "EL-rooftop",
+   "desc": "Terrasse bond\u00e9e, ballons"
+  }
+ },
+ "segments": [
+  {
+   "say": "The first GTA 6 trailer looked like Florida news.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "FLORIDA MAN"
+     },
+     {
+      "t": "ENERGY",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 468.1,
+     "d": 2.45,
+     "x": 0.5,
+     "tags": [
+      "wildlife",
+      "funny",
+      "ingame"
+     ],
+     "q": 2,
+     "group": "EL-tv",
+     "desc": "Gros plan de cerfs-lapins (t\u00e9l\u00e9 du jeu)"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1033.1,
+     "d": 2.8,
+     "x": 0.45,
+     "tags": [
+      "character",
+      "basketball",
+      "day",
+      "funny"
+     ],
+     "q": 2,
+     "group": "EL-montage2",
+     "desc": "Basket sous une maison sur pilotis"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1144.1,
+     "d": 2.8,
+     "x": 0.5,
+     "tags": [
+      "funny",
+      "interior",
+      "character"
+     ],
+     "q": 2,
+     "group": "EL-montage3",
+     "desc": "Deux potes qui rigolent sur un canap\u00e9"
+    }
+   ]
+  },
+  {
+   "say": "Fans matched scenes to real viral clips. Fast.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "REAL"
+     },
+     {
+      "t": "CLIPS?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 600.1,
+     "d": 5.8,
+     "x": 0.4,
+     "tags": [
+      "jason",
+      "rooftop",
+      "party",
+      "crowd",
+      "day"
+     ],
+     "q": 2,
+     "group": "EL-rooftop",
+     "desc": "Bar en terrasse, foule"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 573.1,
+     "d": 1.58,
+     "x": 0.5,
+     "tags": [
+      "rooftop",
+      "party",
+      "crowd",
+      "day"
+     ],
+     "q": 2,
+     "group": "EL-montage",
+     "desc": "F\u00eate sur un toit"
+    }
+   ]
+  },
+  {
+   "say": "A gator strolling into a store. Someone dancing on a moving car. A gator pulled from a pool.",
+   "card": {
+    "type": "list",
+    "title": "Fans spotted",
+    "rows": [
+     {
+      "l": "Gator in a store",
+      "r": "viral"
+     },
+     {
+      "l": "Car-roof dance",
+      "r": "viral"
+     },
+     {
+      "l": "Gator in a pool",
+      "r": "viral"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#Places/Grassrivers/Grassrivers_02.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "places",
+      "swamp",
+      "nature",
+      "wildlife"
+     ],
+     "q": 1,
+     "group": "place-grassrivers",
+     "desc": "Places/Grassrivers/Grassrivers_02.jpg"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 21.25,
+     "d": 1.55,
+     "x": 0.55,
+     "tags": [
+      "wildlife",
+      "iguana",
+      "car",
+      "street",
+      "keys"
+     ],
+     "q": 2,
+     "group": "LT",
+     "desc": "Iguane sur la route, voiture rouge"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 465.1,
+     "d": 2.32,
+     "x": 0.5,
+     "tags": [
+      "nature",
+      "wildlife",
+      "river",
+      "ingame"
+     ],
+     "q": 3,
+     "group": "EL-tv",
+     "desc": "Animaux au bord d'une rivi\u00e8re (t\u00e9l\u00e9 du jeu, plein \u00e9cran)"
+    }
+   ]
+  },
+  {
+   "say": "All moments Florida actually lived through!",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "IT HAPPENED"
+     },
+     {
+      "t": "FOR REAL",
+      "c": "cyan"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1062.1,
+     "d": 4.8,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "race",
+      "racing",
+      "day",
+      "palms",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Course de voitures sur circuit"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 758.6,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "palms",
+      "vicecity",
+      "gameplay",
+      "highway",
+      "traffic"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Autoroute, circulation"
+    }
+   ]
+  },
+  {
+   "say": "But Rockstar never confirmed any of it.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "NOT"
+     },
+     {
+      "t": "CONFIRMED",
+      "c": "coral"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 672.2,
+     "d": 3.6,
+     "x": 0.4,
+     "tags": [
+      "jason",
+      "rooftop",
+      "skyline",
+      "city",
+      "day"
+     ],
+     "q": 3,
+     "group": "EL-rooftop2",
+     "desc": "Jason serre la main d'un homme, skyline derri\u00e8re"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 63.2,
+     "d": 0.8,
+     "x": 0.8,
+     "tags": [
+      "lucia",
+      "sunset",
+      "city"
+     ],
+     "q": 2,
+     "group": "LT",
+     "desc": "Lucia sur un toit au coucher du soleil"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 735.1,
+     "d": 9.42,
+     "x": 0.35,
+     "tags": [
+      "jason",
+      "skyline",
+      "city",
+      "day",
+      "overlook"
+     ],
+     "q": 2,
+     "group": "EL-overlook",
+     "desc": "Jason et un homme face \u00e0 la skyline"
+    }
+   ]
+  },
+  {
+   "say": "Which Florida moment should GTA 6 copy next? Best answer gets pinned.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "WHAT'S"
+     },
+     {
+      "t": "NEXT?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 565.1,
+     "d": 3.58,
+     "x": 0.5,
+     "tags": [
+      "wrestling",
+      "crowd",
+      "day",
+      "funny",
+      "backyard"
+     ],
+     "q": 2,
+     "group": "EL-montage",
+     "desc": "Catch dans un jardin, public"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1108.62,
+     "d": 2.13,
+     "x": 0.5,
+     "tags": [
+      "beach",
+      "crowd",
+      "day",
+      "vicecity",
+      "umbrellas"
+     ],
+     "q": 3,
+     "group": "EL-beach",
+     "desc": "Plage bond\u00e9e, parasols jaunes"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 55.25,
+     "d": 1.75,
+     "x": 0.3,
+     "tags": [
+      "beach",
+      "plane",
+      "crowd",
+      "day",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Plage bond\u00e9e, avion \u00e0 fum\u00e9e rose"
+    }
+   ]
+  }
+ ],
+ "out": "/home/user/gta6/2026-12-05_florida-man-trailer/gta6_2026-12-05_florida-man-trailer.mp4",
+ "shot_len": 3
+}

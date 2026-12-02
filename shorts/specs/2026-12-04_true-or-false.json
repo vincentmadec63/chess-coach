@@ -1,0 +1,399 @@
+{
+ "seed": 869,
+ "source": "Source: Rockstar Games; no PC date as of Dec 2",
+ "broll_auto": {
+  "tags": [
+   "jason",
+   "lucia",
+   "couple",
+   "city"
+  ]
+ },
+ "cover": {
+  "kicker": "GTA 6 QUIZ",
+  "lines": [
+   "ONE IS",
+   "FAKE:coral"
+  ],
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 1020.1,
+   "d": 2.8,
+   "x": 0.45,
+   "tags": [
+    "jason",
+    "lucia",
+    "couple",
+    "day",
+    "street"
+   ],
+   "q": 2,
+   "group": "EL-van2",
+   "desc": "Jason et Lucia le long d'un mur bleu"
+  }
+ },
+ "segments": [
+  {
+   "say": "Three GTA 6 facts. One is fake. Ready?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "TWO TRUE"
+     },
+     {
+      "t": "ONE FAKE",
+      "c": "coral"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Jason and Lucia/Jason_and_Lucia_20.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia"
+     ],
+     "q": 1,
+     "group": "people-jason-and-lucia",
+     "desc": "People/Jason and Lucia/Jason_and_Lucia_20.jpg"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1020.1,
+     "d": 2.8,
+     "x": 0.45,
+     "tags": [
+      "jason",
+      "lucia",
+      "couple",
+      "day",
+      "street"
+     ],
+     "q": 2,
+     "group": "EL-van2",
+     "desc": "Jason et Lucia le long d'un mur bleu"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 26.45,
+     "d": 1.3,
+     "x": 0.35,
+     "tags": [
+      "couple",
+      "lucia",
+      "jason",
+      "car",
+      "city",
+      "day"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Lucia et Jason en d\u00e9capotable"
+    }
+   ]
+  },
+  {
+   "say": "One. You play as two characters. True. Jason and Lucia.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "TWO HEROES"
+     },
+     {
+      "t": "TRUE",
+      "c": "cyan"
+     }
+    ],
+    "kicker": "Fact 1"
+   },
+   "shots": [
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Jason and Lucia/Jason_and_Lucia_16.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia"
+     ],
+     "q": 1,
+     "group": "people-jason-and-lucia",
+     "desc": "People/Jason and Lucia/Jason_and_Lucia_16.jpg"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 387.0,
+     "d": 2.0,
+     "x": 0.45,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia",
+      "interior",
+      "apartment"
+     ],
+     "q": 1,
+     "group": "EL-apart",
+     "desc": "Jason et Lucia dans l'appartement rose"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 40.5,
+     "d": 1.75,
+     "x": 0.25,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia",
+      "car",
+      "port",
+      "day"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Jason et Lucia pr\u00e8s d'une voiture rouge"
+    }
+   ]
+  },
+  {
+   "say": "Two. GTA 6 is out on PC. False! Only PS5 and Xbox Series.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "ON PC"
+     },
+     {
+      "t": "FALSE",
+      "c": "coral"
+     }
+    ],
+    "kicker": "Fact 2"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 531.8,
+     "d": 3.8,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "vicecity",
+      "gameplay",
+      "road"
+     ],
+     "q": 3,
+     "group": "EL-drive",
+     "desc": "Conduite sur une grande avenue"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 779.6,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "skyline",
+      "downtown",
+      "vicecity",
+      "gameplay",
+      "sun"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Gratte-ciel en contre-jour"
+    }
+   ]
+  },
+  {
+   "say": "Three. Leonida has six regions. True. From Vice City to Mount Kalaga.",
+   "card": {
+    "type": "stat",
+    "value": "6",
+    "label": "regions in Leonida",
+    "kicker": "Fact 3: true"
+   },
+   "shots": [
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#Places/Mount Kalaga National Park/Mount_Kalaga_National_Park_05.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "places",
+      "nature",
+      "mountain",
+      "forest"
+     ],
+     "q": 1,
+     "group": "place-mount-kalaga-national-park",
+     "desc": "Places/Mount Kalaga National Park/Mount_Kalaga_National_Park_05.jpg"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 465.1,
+     "d": 2.32,
+     "x": 0.5,
+     "tags": [
+      "nature",
+      "wildlife",
+      "river",
+      "ingame"
+     ],
+     "q": 3,
+     "group": "EL-tv",
+     "desc": "Animaux au bord d'une rivi\u00e8re (t\u00e9l\u00e9 du jeu, plein \u00e9cran)"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#Places/Grassrivers/Grassrivers_02.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "places",
+      "swamp",
+      "nature",
+      "wildlife"
+     ],
+     "q": 1,
+     "group": "place-grassrivers",
+     "desc": "Places/Grassrivers/Grassrivers_02.jpg"
+    }
+   ]
+  },
+  {
+   "say": "And a PC date? Rockstar hasn't announced one.",
+   "card": {
+    "type": "stat",
+    "value": "PC",
+    "label": "no date announced",
+    "c": "coral"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 676.1,
+     "d": 9.7,
+     "x": 0.4,
+     "tags": [
+      "jason",
+      "rooftop",
+      "skyline",
+      "city",
+      "day"
+     ],
+     "q": 3,
+     "group": "EL-rooftop2",
+     "desc": "Jason discute face \u00e0 la skyline de Vice City"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1049.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "kayak",
+      "city",
+      "skyline",
+      "day"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Kayak sur un canal, skyline"
+    }
+   ]
+  },
+  {
+   "say": "Did you get all three right? Score yourself below.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "YOUR"
+     },
+     {
+      "t": "SCORE?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1042.35,
+     "d": 2.4,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "beach",
+      "keys",
+      "day",
+      "swim"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Plongeon depuis un ponton dans la mer"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#Places/Leonida Keys/Leonida_Keys_03.jpg",
+     "x0": 0.3,
+     "x1": 0.6,
+     "tags": [
+      "places",
+      "keys",
+      "beach",
+      "water"
+     ],
+     "q": 1,
+     "group": "place-leonida-keys",
+     "desc": "Places/Leonida Keys/Leonida_Keys_03.jpg"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 750.2,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "palms",
+      "water",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Berline sur la route du front de mer"
+    }
+   ]
+  }
+ ],
+ "out": "/home/user/gta6/2026-12-04_true-or-false/gta6_2026-12-04_true-or-false.mp4",
+ "shot_len": 3
+}

@@ -1,0 +1,397 @@
+{
+ "seed": 638,
+ "source": "Source: Rockstar Games release dates",
+ "broll_auto": {
+  "tags": [
+   "city",
+   "skyline",
+   "car",
+   "driving"
+  ]
+ },
+ "cover": {
+  "kicker": "GTA 6",
+  "lines": [
+   "13 YEARS",
+   "LATER:sun"
+  ],
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 762.8,
+   "d": 4.0,
+   "x": 0.5,
+   "tags": [
+    "car",
+    "driving",
+    "day",
+    "palms",
+    "sun",
+    "vicecity",
+    "gameplay",
+    "highway"
+   ],
+   "q": 3,
+   "group": "EL-drive2",
+   "desc": "Autoroute, soleil entre les palmiers"
+  }
+ },
+ "segments": [
+  {
+   "say": "GTA 6 broke a record nobody wanted.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "A RECORD"
+     },
+     {
+      "t": "NOBODY WANTED",
+      "c": "coral"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1133.1,
+     "d": 5.55,
+     "x": 0.5,
+     "tags": [
+      "parachute",
+      "aerial",
+      "city",
+      "skyline",
+      "day",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "EL-skydive",
+     "desc": "Parachute au-dessus de la ville"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 992.2,
+     "d": 6.6,
+     "x": 0.5,
+     "tags": [
+      "aerial",
+      "city",
+      "skyline",
+      "day",
+      "water",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "EL-aerial",
+     "desc": "Vice City vue du ciel, chauss\u00e9e et baie"
+    }
+   ]
+  },
+  {
+   "say": "GTA 3 to Vice City? Just one year.",
+   "card": {
+    "type": "stat",
+    "value": "1 YEAR",
+    "label": "GTA 3 to Vice City"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 535.8,
+     "d": 2.9,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "bridge",
+      "water",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-drive",
+     "desc": "D\u00e9capotable sur une chauss\u00e9e au-dessus de l'eau"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 929.2,
+     "d": 5.6,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "city",
+      "vicecity",
+      "gameplay"
+     ],
+     "q": 2,
+     "group": "EL-getaway",
+     "desc": "Conduite entre les immeubles"
+    }
+   ]
+  },
+  {
+   "say": "Then two years. Then four. Then five.",
+   "card": {
+    "type": "list",
+    "title": "Wait between games",
+    "rows": [
+     {
+      "l": "III \u2192 Vice City",
+      "r": "1 yr"
+     },
+     {
+      "l": "VC \u2192 San Andreas",
+      "r": "2 yrs"
+     },
+     {
+      "l": "SA \u2192 GTA IV",
+      "r": "4 yrs"
+     },
+     {
+      "l": "IV \u2192 GTA V",
+      "r": "5 yrs"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 544.1,
+     "d": 2.42,
+     "x": 0.3,
+     "tags": [
+      "character",
+      "street",
+      "day",
+      "funny"
+     ],
+     "q": 2,
+     "group": "EL-montage",
+     "desc": "Passant qui se filme devant une boutique"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1020.1,
+     "d": 2.8,
+     "x": 0.45,
+     "tags": [
+      "jason",
+      "lucia",
+      "couple",
+      "day",
+      "street"
+     ],
+     "q": 2,
+     "group": "EL-van2",
+     "desc": "Jason et Lucia le long d'un mur bleu"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1073.1,
+     "d": 3.8,
+     "x": 0.5,
+     "tags": [
+      "street",
+      "day",
+      "character"
+     ],
+     "q": 2,
+     "group": "EL-jewel",
+     "desc": "Passante devant des boutiques"
+    }
+   ]
+  },
+  {
+   "say": "Ready for this one? GTA 5 to GTA 6 took thirteen years!",
+   "card": {
+    "type": "stat",
+    "value": "13 YRS",
+    "label": "Sept 2013 \u2192 Nov 2026",
+    "c": "coral"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 935.2,
+     "d": 5.6,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "city",
+      "vicecity",
+      "gameplay",
+      "palms"
+     ],
+     "q": 2,
+     "group": "EL-getaway",
+     "desc": "Conduite, palmiers"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#Places/Leonida Keys/Leonida_Keys_06.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "places",
+      "keys",
+      "beach",
+      "water"
+     ],
+     "q": 1,
+     "group": "place-leonida-keys",
+     "desc": "Places/Leonida Keys/Leonida_Keys_06.jpg"
+    }
+   ]
+  },
+  {
+   "say": "That's longer than the four gaps before it. Combined.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "MORE THAN"
+     },
+     {
+      "t": "1+2+4+5",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 14.25,
+     "d": 0.85,
+     "x": 0.4,
+     "tags": [
+      "keys",
+      "water",
+      "plane",
+      "day"
+     ],
+     "q": 2,
+     "group": "LT",
+     "desc": "Hydravion sur l'eau turquoise"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Out_Now/GTAVI_Out_Now.mp4",
+     "t": 11.25,
+     "d": 1.35,
+     "x": 0.4,
+     "tags": [
+      "boat",
+      "yacht",
+      "water",
+      "day",
+      "speed"
+     ],
+     "q": 3,
+     "group": "ON",
+     "desc": "Yacht lanc\u00e9 \u00e0 pleine vitesse"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#Places/Leonida Keys/Leonida_Keys_02.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "places",
+      "keys",
+      "beach",
+      "water"
+     ],
+     "q": 1,
+     "group": "place-leonida-keys",
+     "desc": "Places/Leonida Keys/Leonida_Keys_02.jpg"
+    }
+   ]
+  },
+  {
+   "say": "How old were you when GTA 5 came out? Be honest.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "HOW OLD"
+     },
+     {
+      "t": "WERE YOU?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 40.5,
+     "d": 1.75,
+     "x": 0.25,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia",
+      "car",
+      "port",
+      "day"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Jason et Lucia pr\u00e8s d'une voiture rouge"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 387.0,
+     "d": 2.0,
+     "x": 0.45,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia",
+      "interior",
+      "apartment"
+     ],
+     "q": 1,
+     "group": "EL-apart",
+     "desc": "Jason et Lucia dans l'appartement rose"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1013.35,
+     "d": 3.4,
+     "x": 0.45,
+     "tags": [
+      "jason",
+      "lucia",
+      "couple",
+      "day",
+      "street"
+     ],
+     "q": 3,
+     "group": "EL-van2",
+     "desc": "Jason et Lucia c\u00f4te \u00e0 c\u00f4te dans la rue"
+    }
+   ]
+  }
+ ],
+ "out": "/home/user/gta6/2026-12-03_13-year-gap/gta6_2026-12-03_13-year-gap.mp4",
+ "shot_len": 3
+}

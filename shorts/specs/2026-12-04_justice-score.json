@@ -1,0 +1,329 @@
+{
+ "seed": 752,
+ "source": "Source: Rockstar Newswire, VGC",
+ "broll_auto": {
+  "tags": [
+   "nightlife",
+   "club",
+   "party",
+   "neon"
+  ]
+ },
+ "cover": {
+  "kicker": "DEC 11",
+  "lines": [
+   "GTA 6 ALBUM",
+   "NUMBER 2:sun"
+  ],
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 1374.1,
+   "d": 3.8,
+   "x": 0.5,
+   "tags": [
+    "nightlife",
+    "party",
+    "club",
+    "neon"
+   ],
+   "q": 2,
+   "group": "EL-club2",
+   "desc": "Soir\u00e9e sous lumi\u00e8re bleue"
+  }
+ },
+ "segments": [
+  {
+   "say": "GTA 6 is getting a second album. Next week!",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "ALBUM"
+     },
+     {
+      "t": "NUMBER TWO",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1229.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "club",
+      "dj",
+      "neon"
+     ],
+     "q": 2,
+     "group": "EL-night2",
+     "desc": "DJ aux platines"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 600.1,
+     "d": 5.8,
+     "x": 0.4,
+     "tags": [
+      "jason",
+      "rooftop",
+      "party",
+      "crowd",
+      "day"
+     ],
+     "q": 2,
+     "group": "EL-rooftop",
+     "desc": "Bar en terrasse, foule"
+    }
+   ]
+  },
+  {
+   "say": "It's the game's original score. Made by Justice. The French electronic duo.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "JUSTICE"
+     }
+    ],
+    "kicker": "Original score by"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1226.1,
+     "d": 2.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "club",
+      "party",
+      "neon",
+      "night"
+     ],
+     "q": 3,
+     "group": "EL-night2",
+     "desc": "Foule qui danse dans un club"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1059.1,
+     "d": 2.55,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "club",
+      "night",
+      "neon"
+     ],
+     "q": 2,
+     "group": "EL-montage2",
+     "desc": "Piste de danse d'un club"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1243.1,
+     "d": 9.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "night",
+      "neon",
+      "club"
+     ],
+     "q": 2,
+     "group": "EL-club",
+     "desc": "Entr\u00e9e d'un club, n\u00e9ons"
+    }
+   ]
+  },
+  {
+   "say": "It drops {Dec 11|December eleventh}. On streaming, CD and vinyl.",
+   "card": {
+    "type": "list",
+    "title": "Dec 11",
+    "rows": [
+     {
+      "l": "Streaming",
+      "r": "yes"
+     },
+     {
+      "l": "CD",
+      "r": "yes"
+     },
+     {
+      "l": "Vinyl",
+      "r": "yes"
+     },
+     {
+      "l": "Clear vinyl",
+      "r": "limited",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 594.1,
+     "d": 5.8,
+     "x": 0.45,
+     "tags": [
+      "jason",
+      "rooftop",
+      "city",
+      "day",
+      "party",
+      "crowd",
+      "skyline"
+     ],
+     "q": 3,
+     "group": "EL-rooftop",
+     "desc": "Jason sur le rooftop, skyline de Vice City"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 573.1,
+     "d": 1.58,
+     "x": 0.5,
+     "tags": [
+      "rooftop",
+      "party",
+      "crowd",
+      "day"
+     ],
+     "q": 2,
+     "group": "EL-montage",
+     "desc": "F\u00eate sur un toit"
+    }
+   ]
+  },
+  {
+   "say": "It's not The Album. That one launched with the game. And it went number one in America!",
+   "card": {
+    "type": "stat",
+    "value": "#1",
+    "label": "The Album, Billboard 200"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 55.25,
+     "d": 1.75,
+     "x": 0.3,
+     "tags": [
+      "beach",
+      "plane",
+      "crowd",
+      "day",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Plage bond\u00e9e, avion \u00e0 fum\u00e9e rose"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1108.62,
+     "d": 2.13,
+     "x": 0.5,
+     "tags": [
+      "beach",
+      "crowd",
+      "day",
+      "vicecity",
+      "umbrellas"
+     ],
+     "q": 3,
+     "group": "EL-beach",
+     "desc": "Plage bond\u00e9e, parasols jaunes"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 565.1,
+     "d": 3.58,
+     "x": 0.5,
+     "tags": [
+      "wrestling",
+      "crowd",
+      "day",
+      "funny",
+      "backyard"
+     ],
+     "q": 2,
+     "group": "EL-montage",
+     "desc": "Catch dans un jardin, public"
+    }
+   ]
+  },
+  {
+   "say": "Will you stream the score, or buy the vinyl? Follow for the drop.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "STREAM"
+     },
+     {
+      "t": "OR VINYL?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1221.1,
+     "d": 4.8,
+     "x": 0.45,
+     "tags": [
+      "car",
+      "race",
+      "racing",
+      "sunset",
+      "night",
+      "neon",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-night2",
+     "desc": "Course de rue au cr\u00e9puscule, n\u00e9ons sous la voiture"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1119.35,
+     "d": 2.9,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "night",
+      "city",
+      "neon"
+     ],
+     "q": 2,
+     "group": "EL-montage3",
+     "desc": "Conduite de nuit en ville"
+    }
+   ]
+  }
+ ],
+ "out": "/home/user/gta6/2026-12-04_justice-score/gta6_2026-12-04_justice-score.mp4",
+ "shot_len": 3
+}

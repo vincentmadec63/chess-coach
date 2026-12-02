@@ -1,0 +1,397 @@
+{
+ "seed": 1191,
+ "source": "Source: Rockstar Games character reveals",
+ "broll_auto": {
+  "tags": [
+   "jason",
+   "lucia",
+   "character",
+   "couple"
+  ]
+ },
+ "cover": {
+  "kicker": "GTA 6 CAST",
+  "lines": [
+   "9 FACES",
+   "20 SECONDS:sun"
+  ],
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 1013.35,
+   "d": 3.4,
+   "x": 0.45,
+   "tags": [
+    "jason",
+    "lucia",
+    "couple",
+    "day",
+    "street"
+   ],
+   "q": 3,
+   "group": "EL-van2",
+   "desc": "Jason et Lucia c\u00f4te \u00e0 c\u00f4te dans la rue"
+  }
+ },
+ "segments": [
+  {
+   "say": "Nine GTA 6 faces in twenty seconds. Go!",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "9 FACES"
+     },
+     {
+      "t": "20 SECONDS",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 40.5,
+     "d": 1.75,
+     "x": 0.25,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia",
+      "car",
+      "port",
+      "day"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Jason et Lucia pr\u00e8s d'une voiture rouge"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Jason and Lucia/Jason_and_Lucia_13.jpg",
+     "x0": 0.3,
+     "x1": 0.6,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia"
+     ],
+     "q": 1,
+     "group": "people-jason-and-lucia",
+     "desc": "People/Jason and Lucia/Jason_and_Lucia_13.jpg"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1020.1,
+     "d": 2.8,
+     "x": 0.45,
+     "tags": [
+      "jason",
+      "lucia",
+      "couple",
+      "day",
+      "street"
+     ],
+     "q": 2,
+     "group": "EL-van2",
+     "desc": "Jason et Lucia le long d'un mur bleu"
+    }
+   ]
+  },
+  {
+   "say": "Jason Duval and Lucia Caminos. The two you play.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "JASON"
+     },
+     {
+      "t": "& LUCIA",
+      "c": "sun"
+     }
+    ],
+    "kicker": "The leads"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 26.45,
+     "d": 1.3,
+     "x": 0.35,
+     "tags": [
+      "couple",
+      "lucia",
+      "jason",
+      "car",
+      "city",
+      "day"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Lucia et Jason en d\u00e9capotable"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Jason and Lucia/Jason_and_Lucia_16.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia"
+     ],
+     "q": 1,
+     "group": "people-jason-and-lucia",
+     "desc": "People/Jason and Lucia/Jason_and_Lucia_16.jpg"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 387.0,
+     "d": 2.0,
+     "x": 0.45,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia",
+      "interior",
+      "apartment"
+     ],
+     "q": 1,
+     "group": "EL-apart",
+     "desc": "Jason et Lucia dans l'appartement rose"
+    }
+   ]
+  },
+  {
+   "say": "Cal Hampton. Boobie Ike. Dre'Quan Priest.",
+   "card": {
+    "type": "list",
+    "title": "The crew",
+    "rows": [
+     {
+      "l": "Cal",
+      "r": "Hampton"
+     },
+     {
+      "l": "Boobie",
+      "r": "Ike"
+     },
+     {
+      "l": "Dre'Quan",
+      "r": "Priest"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Cal Hampton/Cal_Hampton_01.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "character",
+      "cal-hampton"
+     ],
+     "q": 1,
+     "group": "people-cal-hampton",
+     "desc": "People/Cal Hampton/Cal_Hampton_01.jpg"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Boobie Ike/Boobie_Ike_02.jpg",
+     "x0": 0.3,
+     "x1": 0.6,
+     "tags": [
+      "character",
+      "boobie-ike"
+     ],
+     "q": 1,
+     "group": "people-boobie-ike",
+     "desc": "People/Boobie Ike/Boobie_Ike_02.jpg"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/DreQuan Priest/DreQuan_Priest_01.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "character",
+      "drequan-priest"
+     ],
+     "q": 1,
+     "group": "people-drequan-priest",
+     "desc": "People/DreQuan Priest/DreQuan_Priest_01.jpg"
+    }
+   ]
+  },
+  {
+   "say": "Raul Bautista. Brian Heder. And Real Dimez!",
+   "card": {
+    "type": "list",
+    "title": "And",
+    "rows": [
+     {
+      "l": "Raul",
+      "r": "Bautista"
+     },
+     {
+      "l": "Brian",
+      "r": "Heder"
+     },
+     {
+      "l": "Real Dimez",
+      "r": "duo",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Raul Bautista/Raul_Bautista_01.jpg",
+     "x0": 0.3,
+     "x1": 0.6,
+     "tags": [
+      "character",
+      "raul-bautista"
+     ],
+     "q": 1,
+     "group": "people-raul-bautista",
+     "desc": "People/Raul Bautista/Raul_Bautista_01.jpg"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Brian Heder/Brian_Heder_01.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "character",
+      "brian-heder"
+     ],
+     "q": 1,
+     "group": "people-brian-heder",
+     "desc": "People/Brian Heder/Brian_Heder_01.jpg"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Real Dimez/Real_Dimez_01.jpg",
+     "x0": 0.3,
+     "x1": 0.6,
+     "tags": [
+      "character",
+      "real-dimez"
+     ],
+     "q": 1,
+     "group": "people-real-dimez",
+     "desc": "People/Real Dimez/Real_Dimez_01.jpg"
+    }
+   ]
+  },
+  {
+   "say": "Wait, that's eight names? Real Dimez is a duo. Nine faces!",
+   "card": {
+    "type": "stat",
+    "value": "8 = 9",
+    "label": "Real Dimez is two people"
+   },
+   "shots": [
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Real Dimez/Real_Dimez_02.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "character",
+      "real-dimez"
+     ],
+     "q": 1,
+     "group": "people-real-dimez",
+     "desc": "People/Real Dimez/Real_Dimez_02.jpg"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Real Dimez/Real_Dimez_03.jpg",
+     "x0": 0.3,
+     "x1": 0.6,
+     "tags": [
+      "character",
+      "real-dimez"
+     ],
+     "q": 1,
+     "group": "people-real-dimez",
+     "desc": "People/Real Dimez/Real_Dimez_03.jpg"
+    }
+   ]
+  },
+  {
+   "say": "Who's your favorite so far? One name only.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "YOUR"
+     },
+     {
+      "t": "FAVORITE?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Jason and Lucia/Jason_and_Lucia_10.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia"
+     ],
+     "q": 1,
+     "group": "people-jason-and-lucia",
+     "desc": "People/Jason and Lucia/Jason_and_Lucia_10.jpg"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1013.35,
+     "d": 3.4,
+     "x": 0.45,
+     "tags": [
+      "jason",
+      "lucia",
+      "couple",
+      "day",
+      "street"
+     ],
+     "q": 3,
+     "group": "EL-van2",
+     "desc": "Jason et Lucia c\u00f4te \u00e0 c\u00f4te dans la rue"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 484.2,
+     "d": 5.6,
+     "x": 0.5,
+     "tags": [
+      "jason",
+      "day",
+      "city"
+     ],
+     "q": 2,
+     "group": "EL-parking",
+     "desc": "Jason sort du parking au soleil"
+    }
+   ]
+  }
+ ],
+ "out": "/home/user/gta6/2026-12-06_meet-the-cast/gta6_2026-12-06_meet-the-cast.mp4",
+ "shot_len": 3
+}
