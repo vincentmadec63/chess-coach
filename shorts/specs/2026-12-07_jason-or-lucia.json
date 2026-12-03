@@ -1,0 +1,408 @@
+{
+ "seed": 3109,
+ "source": "Source: Rockstar Games character pages",
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "jason",
+   "lucia",
+   "couple",
+   "keys"
+  ]
+ },
+ "out": "/root/gta6/2026-12-07_0030_jason-or-lucia/gta6_jason-or-lucia_2026-12-07.mp4",
+ "segments": [
+  {
+   "say": "Two GTA 6 leads. Only one gets your vote.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "JASON"
+     },
+     {
+      "t": "OR LUCIA?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1020.1,
+     "d": 2.8,
+     "x": 0.45,
+     "tags": [
+      "jason",
+      "lucia",
+      "couple",
+      "day",
+      "street"
+     ],
+     "q": 2,
+     "group": "EL-van2",
+     "desc": "Jason et Lucia le long d'un mur bleu"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Jason and Lucia/Jason_and_Lucia_03.jpg",
+     "x0": 0.3,
+     "x1": 0.6,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia"
+     ],
+     "q": 1,
+     "group": "people-jason-and-lucia",
+     "desc": "People/Jason and Lucia/Jason_and_Lucia_03.jpg"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Jason and Lucia/Jason_and_Lucia_18.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia"
+     ],
+     "q": 1,
+     "group": "people-jason-and-lucia",
+     "desc": "People/Jason and Lucia/Jason_and_Lucia_18.jpg"
+    }
+   ]
+  },
+  {
+   "say": "Team Jason. He did a stint in the Army. Then he ended up in the Keys.",
+   "card": {
+    "type": "list",
+    "title": "Team Jason",
+    "rows": [
+     {
+      "l": "Past",
+      "r": "Army"
+     },
+     {
+      "l": "Then",
+      "r": "The Keys",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 7.05,
+     "d": 2.85,
+     "x": 0.7,
+     "tags": [
+      "jason",
+      "boat",
+      "closeup"
+     ],
+     "q": 2,
+     "group": "LT",
+     "desc": "Jason polit un bateau, gros plan"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 11.95,
+     "d": 2.2,
+     "x": 0.6,
+     "tags": [
+      "jason",
+      "marina",
+      "day",
+      "phone"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Jason au téléphone sur la marina"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 3.0,
+     "d": 3.9,
+     "x": 0.5,
+     "tags": [
+      "keys",
+      "marina",
+      "aerial",
+      "day",
+      "road",
+      "sign"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Panneau The Keys puis marina vue du ciel"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 484.2,
+     "d": 5.6,
+     "x": 0.5,
+     "tags": [
+      "jason",
+      "day",
+      "city"
+     ],
+     "q": 2,
+     "group": "EL-parking",
+     "desc": "Jason sort du parking au soleil"
+    }
+   ]
+  },
+  {
+   "say": "Team Lucia. She fought for her family. It landed her in prison.",
+   "card": {
+    "type": "list",
+    "title": "Team Lucia",
+    "rows": [
+     {
+      "l": "Why",
+      "r": "Family"
+     },
+     {
+      "l": "Then",
+      "r": "Prison",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 395.2,
+     "d": 6.5,
+     "x": 0.45,
+     "tags": [
+      "lucia",
+      "interior",
+      "apartment",
+      "phone"
+     ],
+     "q": 1,
+     "group": "EL-apart",
+     "desc": "Lucia allongée sur le lit, téléphone"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Jason and Lucia/Jason_and_Lucia_14.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia"
+     ],
+     "q": 1,
+     "group": "people-jason-and-lucia",
+     "desc": "People/Jason and Lucia/Jason_and_Lucia_14.jpg"
+    }
+   ]
+  },
+  {
+   "say": "Sheer luck got her out. Now she has a plan.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "FRESH OUT"
+     },
+     {
+      "t": "WITH A PLAN",
+      "c": "sun"
+     }
+    ],
+    "kicker": "Lucia"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 63.2,
+     "d": 0.8,
+     "x": 0.8,
+     "tags": [
+      "lucia",
+      "sunset",
+      "city"
+     ],
+     "q": 2,
+     "group": "LT",
+     "desc": "Lucia sur un toit au coucher du soleil"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Jason and Lucia/Jason_and_Lucia_20.jpg",
+     "x0": 0.65,
+     "x1": 0.35,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia"
+     ],
+     "q": 1,
+     "group": "people-jason-and-lucia",
+     "desc": "People/Jason and Lucia/Jason_and_Lucia_20.jpg"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1013.35,
+     "d": 3.4,
+     "x": 0.45,
+     "tags": [
+      "jason",
+      "lucia",
+      "couple",
+      "day",
+      "street"
+     ],
+     "q": 3,
+     "group": "EL-van2",
+     "desc": "Jason et Lucia côte à côte dans la rue"
+    }
+   ]
+  },
+  {
+   "say": "And here's the twist. You play both of them!",
+   "card": {
+    "type": "stat",
+    "value": "2",
+    "label": "playable leads"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 387.0,
+     "d": 2.0,
+     "x": 0.45,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia",
+      "interior",
+      "apartment"
+     ],
+     "q": 1,
+     "group": "EL-apart",
+     "desc": "Jason et Lucia dans l'appartement rose"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 67.1,
+     "d": 1.4,
+     "x": 0.55,
+     "tags": [
+      "couple",
+      "romance",
+      "sunset"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Jason et Lucia enlacés au coucher du soleil"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 40.5,
+     "d": 1.75,
+     "x": 0.25,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia",
+      "car",
+      "port",
+      "day"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Jason et Lucia près d'une voiture rouge"
+    }
+   ]
+  },
+  {
+   "say": "So pick a side. Team Jason or Team Lucia? Follow for more Leonida.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "PICK"
+     },
+     {
+      "t": "A SIDE",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 7.2,
+     "d": 6.5,
+     "x": 0.5,
+     "tags": [
+      "night",
+      "jason",
+      "lucia",
+      "walk",
+      "street"
+     ],
+     "q": 1,
+     "group": "EL-projects",
+     "desc": "Jason et Lucia marchent de nuit vers un immeuble"
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Jason and Lucia/Jason_and_Lucia_13.jpg",
+     "x0": 0.3,
+     "x1": 0.6,
+     "tags": [
+      "couple",
+      "jason",
+      "lucia"
+     ],
+     "q": 1,
+     "group": "people-jason-and-lucia",
+     "desc": "People/Jason and Lucia/Jason_and_Lucia_13.jpg"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "GTA 6 DEBATE",
+  "lines": [
+   "JASON",
+   "OR LUCIA?:sun"
+  ],
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 1013.35,
+   "d": 3.4,
+   "x": 0.45,
+   "tags": [
+    "jason",
+    "lucia",
+    "couple",
+    "day",
+    "street"
+   ],
+   "q": 3,
+   "group": "EL-van2",
+   "desc": "Jason et Lucia côte à côte dans la rue"
+  }
+ }
+}

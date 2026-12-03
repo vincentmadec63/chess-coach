@@ -1,0 +1,467 @@
+{
+ "seed": 2417,
+ "source": "Source: NME, Hollywood Reporter, Loudwire",
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "nightlife",
+   "neon",
+   "car",
+   "sunset",
+   "beach"
+  ]
+ },
+ "out": "/root/gta6/2026-12-06_1830_trailer-songs/gta6_trailer-songs_2026-12-06.mp4",
+ "segments": [
+  {
+   "say": "Both GTA 6 trailers used songs older than GTA itself.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "OLDER"
+     },
+     {
+      "t": "THAN GTA",
+      "c": "sun"
+     }
+    ],
+    "kicker": "GTA 6 trailer songs"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1207.1,
+     "d": 5.8,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "night",
+      "skyline",
+      "city"
+     ],
+     "q": 2,
+     "group": "EL-night1",
+     "desc": "4x4 vers la skyline illuminée"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1214.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "city",
+      "night",
+      "neon",
+      "skyscraper",
+      "vicecity"
+     ],
+     "q": 3,
+     "group": "EL-night1",
+     "desc": "Gratte-ciel au néon rose"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 64.05,
+     "d": 0.85,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "night"
+     ],
+     "q": 1,
+     "group": "LT",
+     "desc": "Feux arrière de nuit"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1233.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "night",
+      "aerial",
+      "neon",
+      "city"
+     ],
+     "q": 2,
+     "group": "EL-night2",
+     "desc": "La ville de nuit vue d'en haut, néon arc-en-ciel"
+    }
+   ]
+  },
+  {
+   "say": "Trailer one, {December 2023|December twenty twenty-three}. Tom Petty, Love Is a Long Road.",
+   "card": {
+    "type": "list",
+    "title": "Trailer 1",
+    "sub": "Love Is a Long Road",
+    "rows": [
+     {
+      "l": "Tom Petty",
+      "r": "1989",
+      "hl": true
+     },
+     {
+      "l": "Released",
+      "r": "Dec 2023"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 754.4,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "palms",
+      "sun",
+      "vicecity",
+      "gameplay",
+      "highway"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Autoroute sous les palmiers, contre-jour"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 762.8,
+     "d": 4.0,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "driving",
+      "day",
+      "palms",
+      "sun",
+      "vicecity",
+      "gameplay",
+      "highway"
+     ],
+     "q": 3,
+     "group": "EL-drive2",
+     "desc": "Autoroute, soleil entre les palmiers"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 67.1,
+     "d": 1.4,
+     "x": 0.55,
+     "tags": [
+      "couple",
+      "romance",
+      "sunset"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Jason et Lucia enlacés au coucher du soleil"
+    }
+   ]
+  },
+  {
+   "say": "Fun fact. Petty was born in Florida. Leonida's real-life twin.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "BORN IN"
+     },
+     {
+      "t": "FLORIDA",
+      "c": "sun"
+     }
+    ],
+    "kicker": "Tom Petty"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1042.35,
+     "d": 2.4,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "beach",
+      "keys",
+      "day",
+      "swim"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Plongeon depuis un ponton dans la mer"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1108.62,
+     "d": 2.13,
+     "x": 0.5,
+     "tags": [
+      "beach",
+      "crowd",
+      "day",
+      "vicecity",
+      "umbrellas"
+     ],
+     "q": 3,
+     "group": "EL-beach",
+     "desc": "Plage bondée, parasols jaunes"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1030.1,
+     "d": 2.8,
+     "x": 0.5,
+     "tags": [
+      "swamp",
+      "nature",
+      "boat",
+      "airboat",
+      "day",
+      "water"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Hydroglisseur dans le marais"
+    }
+   ]
+  },
+  {
+   "say": "Trailer two, {May 2025|May twenty twenty-five}. The Pointer Sisters, Hot Together.",
+   "card": {
+    "type": "list",
+    "title": "Trailer 2",
+    "sub": "Hot Together",
+    "rows": [
+     {
+      "l": "Pointer Sisters",
+      "r": "1986",
+      "hl": true
+     },
+     {
+      "l": "Released",
+      "r": "May 2025"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1243.1,
+     "d": 9.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "night",
+      "neon",
+      "club"
+     ],
+     "q": 2,
+     "group": "EL-club",
+     "desc": "Entrée d'un club, néons"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1226.1,
+     "d": 2.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "club",
+      "party",
+      "neon",
+      "night"
+     ],
+     "q": 3,
+     "group": "EL-night2",
+     "desc": "Foule qui danse dans un club"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1059.1,
+     "d": 2.55,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "club",
+      "night",
+      "neon"
+     ],
+     "q": 2,
+     "group": "EL-montage2",
+     "desc": "Piste de danse d'un club"
+    }
+   ]
+  },
+  {
+   "say": "Its Spotify streams jumped {182,000%|one hundred eighty-two thousand percent}!",
+   "card": {
+    "type": "stat",
+    "value": "+182,000%",
+    "s": 190,
+    "label": "Spotify streams\nin one week"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1218.1,
+     "d": 2.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "party",
+      "pool",
+      "night",
+      "neon"
+     ],
+     "q": 3,
+     "group": "EL-night2",
+     "desc": "Fête au bord d'une piscine néon"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1221.1,
+     "d": 4.8,
+     "x": 0.45,
+     "tags": [
+      "car",
+      "race",
+      "racing",
+      "sunset",
+      "night",
+      "neon",
+      "gameplay"
+     ],
+     "q": 3,
+     "group": "EL-night2",
+     "desc": "Course de rue au crépuscule, néons sous la voiture"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1229.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "nightlife",
+      "club",
+      "dj",
+      "neon"
+     ],
+     "q": 2,
+     "group": "EL-night2",
+     "desc": "DJ aux platines"
+    }
+   ]
+  },
+  {
+   "say": "Which trailer song hits harder? Petty or the Pointer Sisters?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "PETTY"
+     },
+     {
+      "t": "OR POINTER?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1045.1,
+     "d": 1.8,
+     "x": 0.5,
+     "tags": [
+      "water",
+      "jetski",
+      "sunset",
+      "boat"
+     ],
+     "q": 3,
+     "group": "EL-montage2",
+     "desc": "Jet-ski au coucher du soleil"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 26.45,
+     "d": 1.3,
+     "x": 0.35,
+     "tags": [
+      "couple",
+      "lucia",
+      "jason",
+      "car",
+      "city",
+      "day"
+     ],
+     "q": 3,
+     "group": "LT",
+     "desc": "Lucia et Jason en décapotable"
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1207.1,
+     "d": 5.8,
+     "x": 0.5,
+     "tags": [
+      "car",
+      "night",
+      "skyline",
+      "city"
+     ],
+     "q": 2,
+     "group": "EL-night1",
+     "desc": "4x4 vers la skyline illuminée"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "kicker": "GTA 6 TRAILERS",
+  "lines": [
+   "THE SONGS",
+   "DECODED:sun"
+  ],
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 1045.1,
+   "d": 1.8,
+   "x": 0.5,
+   "tags": [
+    "water",
+    "jetski",
+    "sunset",
+    "boat"
+   ],
+   "q": 3,
+   "group": "EL-montage2",
+   "desc": "Jet-ski au coucher du soleil"
+  }
+ }
+}
