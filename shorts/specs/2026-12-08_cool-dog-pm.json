@@ -1,0 +1,123 @@
+{
+ "seed": 71,
+ "source": "Source: Game Informer, Dexerto, KeenGamer",
+ "shot_len": 2.0,
+ "broll_auto": {
+  "tags": [
+   "water",
+   "beach",
+   "keys",
+   "boat",
+   "swim"
+  ]
+ },
+ "segments": [
+  {
+   "say": "GTA 6 has a lifeguard. It's a dog.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "THE LIFEGUARD"
+     },
+     {
+      "t": "IS A DOG",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1042.35,
+     "d": 2.4,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1045.1,
+     "d": 1.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Swim way too far from land, and you'll hear barking.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "screenshot",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#Places/Leonida Keys/Leonida_Keys_01.jpg",
+     "x0": 0.35,
+     "x1": 0.6
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1036.1,
+     "d": 2.45,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Then a dog on a jet ski pulls up. Goggles. Life jacket.",
+   "card": {
+    "type": "list",
+    "title": "Cool Dog",
+    "rows": [
+     {
+      "l": "Ride",
+      "r": "Jet ski"
+     },
+     {
+      "l": "Gear",
+      "r": "Goggles + life jacket",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1045.1,
+     "d": 1.8,
+     "x": 0.5
+    },
+    {
+     "kind": "screenshot",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#Places/Leonida Keys/Leonida_Keys_05.jpg",
+     "x0": 0.35,
+     "x1": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Players call him Cool Dog. He's there to rescue you.",
+   "card": null
+  },
+  {
+   "say": "Fans think he's based on Loosy, a real jet ski dog from Fort Lauderdale.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "BASED ON"
+     },
+     {
+      "t": "A REAL DOG?",
+      "c": "sun"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Have you met him yet?",
+   "card": null
+  }
+ ],
+ "out": "/home/user/proto/cool-dog.mp4"
+}

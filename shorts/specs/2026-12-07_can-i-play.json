@@ -1,0 +1,121 @@
+{
+ "seed": 66,
+ "source": "Source: Rockstar Games, PC Gamer",
+ "shot_len": 1.6,
+ "broll_auto": {
+  "tags": [
+   "car",
+   "city",
+   "driving",
+   "neon",
+   "vicecity"
+  ]
+ },
+ "segments": [
+  {
+   "say": "Can I play GTA 6 on my PC?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "ON MY PC?"
+     },
+     {
+      "t": "NOT YET",
+      "c": "coral"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Not yet. On my PS4?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "MY PS4?"
+     },
+     {
+      "t": "NO",
+      "c": "coral"
+     }
+    ]
+   }
+  },
+  {
+   "say": "No. My Switch 2?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "SWITCH 2?"
+     },
+     {
+      "t": "NO",
+      "c": "coral"
+     }
+    ]
+   }
+  },
+  {
+   "say": "No. My fridge?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "MY FRIDGE?"
+     },
+     {
+      "t": "BRO.",
+      "c": "coral"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Only PS5 and Xbox Series. No PC date yet.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "PS5 + XBOX"
+     },
+     {
+      "t": "SERIES ONLY",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 535.8,
+     "d": 2.9,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 992.2,
+     "d": 6.6,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "So, what are you playing it on?",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 750.2,
+     "d": 4.0,
+     "x": 0.5
+    }
+   ]
+  }
+ ],
+ "out": "/home/user/proto/can-i-play.mp4"
+}

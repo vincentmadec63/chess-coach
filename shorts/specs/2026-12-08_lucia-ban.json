@@ -1,0 +1,148 @@
+{
+ "seed": 88,
+ "source": "Source: TikTok trend via Game Rant, SVG",
+ "shot_len": 2.0,
+ "segments": [
+  {
+   "say": "Girls on TikTok are banning their boyfriends from GTA 6.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "BANNED"
+     },
+     {
+      "t": "FROM GTA 6",
+      "c": "coral"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1013.35,
+     "d": 3.4,
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "say": "The reason? Her.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Lucia Caminos/Lucia_Caminos_02.jpg",
+     "x0": 0.5,
+     "x1": 0.47
+    }
+   ]
+  },
+  {
+   "say": "Lucia. And her love story with Jason.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 67.1,
+     "d": 1.4,
+     "x": 0.55
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 26.45,
+     "d": 1.3,
+     "x": 0.35
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 387.0,
+     "d": 2.0,
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Some say it's basically cheating. Others say it's just a game.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "CHEATING"
+     },
+     {
+      "t": "OR NOT?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Lucia Caminos/Lucia_Caminos_06.jpg",
+     "x0": 0.48,
+     "x1": 0.55
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Lucia Caminos/Lucia_Caminos_10.jpg",
+     "x0": 0.4,
+     "x1": 0.46
+    }
+   ]
+  },
+  {
+   "say": "So who's right? Comment below.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1013.35,
+     "d": 3.4,
+     "x": 0.45
+    }
+   ]
+  }
+ ],
+ "out": "/home/user/proto/lucia-ban.mp4",
+ "broll": [
+  {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 1020.1,
+   "d": 2.8,
+   "x": 0.45
+  },
+  {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+   "t": 63.2,
+   "d": 0.8,
+   "x": 0.8
+  },
+  {
+   "kind": "still",
+   "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Lucia Caminos/Lucia_Caminos_09.jpg",
+   "x0": 0.55,
+   "x1": 0.5
+  },
+  {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 7.2,
+   "d": 6.5,
+   "x": 0.5
+  },
+  {
+   "kind": "still",
+   "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Lucia Caminos/Lucia_Caminos_03.jpg",
+   "x0": 0.55,
+   "x1": 0.6
+  }
+ ]
+}
