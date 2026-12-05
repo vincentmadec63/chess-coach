@@ -1,0 +1,177 @@
+{
+ "out": "gta6_before-gta6-meme_2026-12-09.mp4",
+ "source": "Source: Know Your Meme, Den of Geek, GTA Intel",
+ "seed": 214,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "city",
+   "skyline",
+   "aerial",
+   "crowd",
+   "nightlife"
+  ]
+ },
+ "segments": [
+  {
+   "say": "For years, the internet had one joke. We got X before GTA 6.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "WE GOT X"
+     },
+     {
+      "t": "BEFORE GTA 6",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Out_Now/GTAVI_Out_Now.mp4",
+     "t": 5.25,
+     "d": 1.45,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 992.2,
+     "d": 6.6,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "A new Pope? Before GTA 6.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1095.1,
+     "d": 8.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Twitter turning into X? Before GTA 6.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 544.1,
+     "d": 2.42,
+     "x": 0.3
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1144.1,
+     "d": 2.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "A mini-moon in our sky? Before GTA 6!",
+   "card": {
+    "type": "list",
+    "title": "Before GTA 6",
+    "rows": [
+     {
+      "l": "Twitter became X",
+      "r": "2023"
+     },
+     {
+      "l": "A mini-moon",
+      "r": "2024"
+     },
+     {
+      "l": "A new Pope",
+      "r": "2025",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1128.1,
+     "d": 4.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Then on {Nov 19|November nineteenth}, the joke finally died.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1226.1,
+     "d": 2.8,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1233.1,
+     "d": 1.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "So what do we get before GTA 7?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "BEFORE"
+     },
+     {
+      "t": "GTA 7?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1214.1,
+     "d": 1.8,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 745.1,
+     "d": 4.8,
+     "x": 0.55
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 992.2,
+   "d": 6.6,
+   "x": 0.5
+  },
+  "kicker": "RIP the meme",
+  "lines": [
+   "WE GOT X",
+   "BEFORE GTA 6:sun"
+  ]
+ }
+}
