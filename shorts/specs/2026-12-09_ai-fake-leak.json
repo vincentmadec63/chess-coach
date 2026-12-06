@@ -1,0 +1,162 @@
+{
+ "out": "gta6_ai-fake-leak_2026-12-09.mp4",
+ "source": "Source: Tech Times, VGTimes, TweakTown",
+ "seed": 317,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "night",
+   "neon",
+   "city",
+   "phone",
+   "lucia"
+  ]
+ },
+ "segments": [
+  {
+   "say": "This GTA 6 leak fooled {8 million|eight million} people.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "8 MILLION"
+     },
+     {
+      "t": "FOOLED",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 7.2,
+     "d": 6.5,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "It showed Lucia, walking in the rain.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 63.2,
+     "d": 0.8,
+     "x": 0.8
+    },
+    {
+     "kind": "still",
+     "src": "{V}/screenshots/GTAVI_Screenshots.zip#People/Lucia Caminos/Lucia_Caminos_02.jpg",
+     "x0": 0.5,
+     "x1": 0.47
+    }
+   ]
+  },
+  {
+   "say": "Fans lost it. Then the creator came clean.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1033.1,
+     "d": 2.8,
+     "x": 0.45
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1119.35,
+     "d": 2.9,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Every single frame was made by AI!",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "IT WAS ALL"
+     },
+     {
+      "t": "AI",
+      "c": "coral"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1214.1,
+     "d": 1.8,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1233.1,
+     "d": 1.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "They called it an experiment. Then deleted the posts.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1207.1,
+     "d": 5.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Would you have fallen for it?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "WOULD YOU"
+     },
+     {
+      "t": "FALL FOR IT?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1013.35,
+     "d": 3.4,
+     "x": 0.45
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 7.2,
+   "d": 6.5,
+   "x": 0.5
+  },
+  "kicker": "Fake GTA 6 leak",
+  "lines": [
+   "8 MILLION",
+   "FOOLED:sun"
+  ]
+ }
+}

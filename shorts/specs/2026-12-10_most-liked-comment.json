@@ -1,0 +1,144 @@
+{
+ "out": "gta6_most-liked-comment_2026-12-10.mp4",
+ "source": "Source: Dexerto, GGRecon, Daily Dot",
+ "seed": 529,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "crowd",
+   "party",
+   "phone",
+   "rooftop",
+   "nightlife"
+  ]
+ },
+ "segments": [
+  {
+   "say": "One GTA 6 comment got {3.7 million|three point seven million} likes.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "3.7M LIKES"
+     },
+     {
+      "t": "ONE COMMENT",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 594.1,
+     "d": 5.8,
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "say": "It said: most liked comment about GTA 6 before GTA 6.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1095.1,
+     "d": 8.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Dylan Page posted it on TikTok in {Dec 2023|December twenty twenty-three}.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 573.1,
+     "d": 1.58,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 639.45,
+     "d": 2.3,
+     "x": 0.45
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 645.1,
+     "d": 5.35,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Two months later, it reportedly broke the record!",
+   "card": {
+    "type": "stat",
+    "kicker": "Feb 2024",
+    "value": "3.7M",
+    "label": "likes, a reported TikTok record"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 745.1,
+     "d": 4.8,
+     "x": 0.55
+    }
+   ]
+  },
+  {
+   "say": "So, did you like it? Be honest.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "DID YOU"
+     },
+     {
+      "t": "LIKE IT?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1020.1,
+     "d": 2.8,
+     "x": 0.45
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1049.1,
+     "d": 1.8,
+     "x": 0.5
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 594.1,
+   "d": 5.8,
+   "x": 0.45
+  },
+  "kicker": "TikTok record",
+  "lines": [
+   "3.7M LIKES",
+   "ONE COMMENT:sun"
+  ]
+ }
+}
