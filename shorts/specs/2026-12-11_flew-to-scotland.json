@@ -1,0 +1,177 @@
+{
+ "out": "gta6_flew-to-scotland_2026-12-11.mp4",
+ "source": "Source: Kotaku, PC Gamer, Daily Dot",
+ "seed": 1207,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "airport",
+   "plane",
+   "street",
+   "phone",
+   "city"
+  ]
+ },
+ "segments": [
+  {
+   "say": "A fan flew to Scotland to yell about GTA 6.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "FLEW TO"
+     },
+     {
+      "t": "SCOTLAND",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1176.1,
+     "d": 3.8,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1147.48,
+     "d": 3.54,
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "say": "An American TikToker went straight to Rockstar North in Edinburgh.",
+   "card": {
+    "type": "list",
+    "title": "The trip",
+    "rows": [
+     {
+      "l": "From",
+      "r": "USA"
+     },
+     {
+      "l": "To",
+      "r": "Rockstar North"
+     },
+     {
+      "l": "Posted",
+      "r": "Sep 30, 2025",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 380.1,
+     "d": 2.38,
+     "x": 0.55
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1026.2,
+     "d": 3.7,
+     "x": 0.55
+    }
+   ]
+  },
+  {
+   "say": "He filmed himself yelling at people he thought were devs.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1095.1,
+     "d": 8.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "He wanted delay news and a new trailer.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 11.95,
+     "d": 2.2,
+     "x": 0.6
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 395.2,
+     "d": 6.5,
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Fans roasted him. Staff couldn't answer anyway!",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1144.1,
+     "d": 2.8,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 565.1,
+     "d": 3.58,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Dedication, or way too far?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "DEDICATION"
+     },
+     {
+      "t": "OR TOO FAR?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 594.1,
+     "d": 5.8,
+     "x": 0.45
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 1176.1,
+   "d": 3.8,
+   "x": 0.5
+  },
+  "kicker": "For GTA 6",
+  "lines": [
+   "HE FLEW TO",
+   "SCOTLAND:sun"
+  ]
+ }
+}

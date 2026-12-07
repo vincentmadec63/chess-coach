@@ -1,0 +1,178 @@
+{
+ "out": "gta6_gta-online-clues_2026-12-10.mp4",
+ "source": "Source: Beebom, All Things How (fan theories)",
+ "seed": 883,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "city",
+   "street",
+   "mural",
+   "downtown",
+   "vicecity"
+  ]
+ },
+ "segments": [
+  {
+   "say": "GTA Online was hiding GTA 6 clues.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "HIDDEN IN"
+     },
+     {
+      "t": "GTA ONLINE",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 380.1,
+     "d": 2.38,
+     "x": 0.55
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1026.2,
+     "d": 3.7,
+     "x": 0.55
+    }
+   ]
+  },
+  {
+   "say": "Players dug through the Kortz Center heist update.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 519.2,
+     "d": 4.0,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 787.0,
+     "d": 2.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "One character there wears a familiar necklace.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 544.1,
+     "d": 2.42,
+     "x": 0.3
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1144.1,
+     "d": 2.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "It looks just like Cal Hampton's from GTA 6!",
+   "card": {
+    "type": "title",
+    "kicker": "Spotted",
+    "lines": [
+     {
+      "t": "CAL'S"
+     },
+     {
+      "t": "NECKLACE",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1013.35,
+     "d": 3.4,
+     "x": 0.45
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1020.1,
+     "d": 2.8,
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Fans even think one painting shows the Leonida map.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1233.1,
+     "d": 1.8,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 775.4,
+     "d": 4.0,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Did you spot any of these?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "DID YOU"
+     },
+     {
+      "t": "SPOT THEM?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 594.1,
+     "d": 5.8,
+     "x": 0.45
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 1026.2,
+   "d": 3.7,
+   "x": 0.55
+  },
+  "kicker": "Fans found",
+  "lines": [
+   "GTA 6 CLUES",
+   "IN GTA ONLINE:sun"
+  ]
+ }
+}
