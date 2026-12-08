@@ -1,0 +1,157 @@
+{
+ "out": "gta6_played-early_2026-12-11.mp4",
+ "source": "Source: Dexerto, GTABoom, GamingBible",
+ "seed": 1211,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "phone",
+   "tv",
+   "interior",
+   "funny",
+   "apartment"
+  ]
+ },
+ "segments": [
+  {
+   "say": "In March, GTA 6 showed up as recently played.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "PLAYED IT"
+     },
+     {
+      "t": "EARLY?",
+      "c": "sun"
+     }
+    ],
+    "kicker": "PS5 profiles"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 445.2,
+     "d": 2.5,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 395.2,
+     "d": 6.5,
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Fans found two hidden title {IDs|I Ds}.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1095.1,
+     "d": 8.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "They used them to flex GTA 6 on their profiles.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1144.1,
+     "d": 2.8,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 544.1,
+     "d": 2.42,
+     "x": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Zero trophies. Zero gameplay. It was all fake!",
+   "card": {
+    "type": "stat",
+    "value": "0",
+    "label": "trophies earned"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 468.1,
+     "d": 2.45,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 471.2,
+     "d": 5.6,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Then the {IDs|I Ds} got pulled. Flex over.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 431.0,
+     "d": 12.5,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Be honest. Would you have flexed it too?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "WOULD YOU"
+     },
+     {
+      "t": "FLEX IT?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 594.1,
+     "d": 5.8,
+     "x": 0.45
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 395.2,
+   "d": 6.5,
+   "x": 0.45
+  },
+  "kicker": "March 2026",
+  "lines": [
+   "PLAYED GTA 6",
+   "EARLY?:sun"
+  ]
+ }
+}
