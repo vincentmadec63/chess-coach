@@ -1,0 +1,210 @@
+{
+ "out": "gta6_fired-over-gta6_2026-12-13.mp4",
+ "source": "Source: Kotaku, Dexerto, GTABoom",
+ "seed": 1337,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "beach",
+   "umbrellas",
+   "crowd",
+   "day",
+   "water"
+  ]
+ },
+ "segments": [
+  {
+   "say": "This guy says GTA 6 cost him his job.",
+   "card": {
+    "type": "title",
+    "kicker": "Miami Beach",
+    "lines": [
+     {
+      "t": "FIRED OVER"
+     },
+     {
+      "t": "GTA 6?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1042.35,
+     "d": 2.4,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 55.25,
+     "d": 1.75,
+     "x": 0.3
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Out_Now/GTAVI_Out_Now.mp4",
+     "t": 5.25,
+     "d": 1.45,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "In October, Vice City beach gear landed on South Beach.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Out_Now/GTAVI_Out_Now.mp4",
+     "t": 11.25,
+     "d": 1.35,
+     "x": 0.4
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Out_Now/GTAVI_Out_Now.mp4",
+     "t": 12.75,
+     "d": 1.3,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1049.1,
+     "d": 1.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "A beach worker filmed the chairs and umbrellas.",
+   "card": {
+    "type": "list",
+    "title": "What he posted",
+    "rows": [
+     {
+      "l": "Where",
+      "r": "South Beach"
+     },
+     {
+      "l": "What",
+      "r": "Vice City gear"
+     },
+     {
+      "l": "When",
+      "r": "Oct 2026"
+     },
+     {
+      "l": "Result",
+      "r": "Let go",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 14.25,
+     "d": 0.85,
+     "x": 0.4
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 3.0,
+     "d": 3.9,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "The video blew up. His boss didn't like it.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1095.1,
+     "d": 8.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "He says they let him go!",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1033.1,
+     "d": 2.8,
+     "x": 0.45
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1144.1,
+     "d": 2.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Worth it for the views?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "WORTH IT"
+     },
+     {
+      "t": "FOR VIEWS?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1045.1,
+     "d": 1.8,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 18.0,
+     "d": 0.9,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 67.1,
+     "d": 1.4,
+     "x": 0.55
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 1042.35,
+   "d": 2.4,
+   "x": 0.5
+  },
+  "kicker": "Miami Beach",
+  "lines": [
+   "FIRED",
+   "OVER GTA 6?:sun"
+  ]
+ }
+}

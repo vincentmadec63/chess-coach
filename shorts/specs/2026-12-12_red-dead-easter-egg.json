@@ -1,0 +1,185 @@
+{
+ "out": "gta6_red-dead-easter-egg_2026-12-12.mp4",
+ "source": "Source: GameSpot, Charlie Intel, GTABoom",
+ "seed": 1251,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "city",
+   "street",
+   "day",
+   "vicecity",
+   "mural"
+  ]
+ },
+ "segments": [
+  {
+   "say": "Rockstar hid a Red Dead outlaw in the GTA 6 trailer.",
+   "card": {
+    "type": "title",
+    "kicker": "Trailer 1 easter egg",
+    "lines": [
+     {
+      "t": "RED DEAD"
+     },
+     {
+      "t": "IN GTA 6?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 380.1,
+     "d": 2.38,
+     "x": 0.55
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1026.2,
+     "d": 3.7,
+     "x": 0.55
+    }
+   ]
+  },
+  {
+   "say": "Fans spotted a face on a store door.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 479.1,
+     "d": 2.28,
+     "x": 0.55
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 544.1,
+     "d": 2.42,
+     "x": 0.3
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Out_Now/GTAVI_Out_Now.mp4",
+     "t": 5.25,
+     "d": 1.45,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "It matches Everett Morgan. A wanted man from Red Dead Online!",
+   "card": {
+    "type": "list",
+    "title": "The match",
+    "rows": [
+     {
+      "l": "Spotted on",
+      "r": "Store door"
+     },
+     {
+      "l": "Looks like",
+      "r": "Everett Morgan",
+      "hl": true
+     },
+     {
+      "l": "From",
+      "r": "Red Dead Online"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1095.1,
+     "d": 8.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Same mustache. Same messy hair.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1013.35,
+     "d": 3.4,
+     "x": 0.45
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1020.1,
+     "d": 2.8,
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Rockstar never confirmed it.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 745.1,
+     "d": 4.8,
+     "x": 0.55
+    }
+   ]
+  },
+  {
+   "say": "Coincidence, or a Rockstar wink?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "COINCIDENCE"
+     },
+     {
+      "t": "OR WINK?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1214.1,
+     "d": 1.8,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1207.1,
+     "d": 5.8,
+     "x": 0.5
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 1026.2,
+   "d": 3.7,
+   "x": 0.55
+  },
+  "kicker": "Trailer 1",
+  "lines": [
+   "RED DEAD",
+   "EASTER EGG:sun"
+  ]
+ }
+}
