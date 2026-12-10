@@ -1,0 +1,212 @@
+{
+ "out": "gta6_tommy-vercetti_2026-12-14.mp4",
+ "source": "Source: Mein-MMO, GamePro, GGRecon, GTABoom",
+ "seed": 4421,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "night",
+   "neon",
+   "city",
+   "vicecity",
+   "skyline"
+  ]
+ },
+ "segments": [
+  {
+   "say": "Is Tommy Vercetti hiding in GTA 6?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "TOMMY"
+     },
+     {
+      "t": "IS BACK?",
+      "c": "sun"
+     }
+    ],
+    "kicker": "Vice City legend"
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1214.1,
+     "d": 1.8,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1233.1,
+     "d": 1.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Fans found two clues in the trailers.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 18.0,
+     "d": 0.9,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1207.1,
+     "d": 5.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Clue one. A mansion that looks just like his.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 745.1,
+     "d": 4.8,
+     "x": 0.55
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 754.4,
+     "d": 4.0,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Clue two. Trailer two, at {0:33|thirty-three seconds}.",
+   "card": {
+    "type": "list",
+    "title": "The clues",
+    "rows": [
+     {
+      "l": "Trailer 1",
+      "r": "His mansion?"
+     },
+     {
+      "l": "Trailer 2, 0:33",
+      "r": "Lizard on a wall"
+     },
+     {
+      "l": "The lizard wears",
+      "r": "Tommy's shirt",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 484.2,
+     "d": 5.6,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 11.95,
+     "d": 2.2,
+     "x": 0.6
+    }
+   ]
+  },
+  {
+   "say": "A lizard on the wall wears Tommy's Hawaiian shirt!",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 588.3,
+     "d": 5.6,
+     "x": 0.45
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 3.0,
+     "d": 3.9,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Rockstar? Silent.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1243.1,
+     "d": 9.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Should Tommy come back? Yes or no?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "TOMMY BACK?"
+     },
+     {
+      "t": "YES OR NO",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1218.1,
+     "d": 2.8,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1229.1,
+     "d": 1.8,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Out_Now/GTAVI_Out_Now.mp4",
+     "t": 5.25,
+     "d": 1.45,
+     "x": 0.5
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 1214.1,
+   "d": 1.8,
+   "x": 0.5
+  },
+  "kicker": "Vice City legend",
+  "lines": [
+   "TOMMY",
+   "IS BACK?:sun"
+  ]
+ }
+}
