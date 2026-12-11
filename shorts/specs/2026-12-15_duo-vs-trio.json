@@ -1,0 +1,180 @@
+{
+ "out": "gta6_duo-vs-trio_2026-12-15.mp4",
+ "source": "Source: Reddit via Esquire India, Dotesports",
+ "seed": 2290,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "jason",
+   "lucia",
+   "couple",
+   "city"
+  ]
+ },
+ "segments": [
+  {
+   "say": "Jason and Lucia, or Michael, Trevor and Franklin?",
+   "card": {
+    "type": "title",
+    "kicker": "Reddit is split",
+    "lines": [
+     {
+      "t": "DUO"
+     },
+     {
+      "t": "VS TRIO",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1013.35,
+     "d": 3.4,
+     "x": 0.45
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 26.45,
+     "d": 1.3,
+     "x": 0.35
+    }
+   ]
+  },
+  {
+   "say": "GTA fans are fighting about it.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 67.1,
+     "d": 1.4,
+     "x": 0.55
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1020.1,
+     "d": 2.8,
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Team trio says three heroes is iconic.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 783.8,
+     "d": 4.0,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 992.2,
+     "d": 6.6,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Team duo says a couple on the run feels brand new.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Launch_Trailer/GTAVI_Launch_Trailer.mp4",
+     "t": 40.5,
+     "d": 1.75,
+     "x": 0.25
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 387.0,
+     "d": 2.0,
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Three heroes in 2013. Two in 2026!",
+   "card": {
+    "type": "list",
+    "title": "The debate",
+    "rows": [
+     {
+      "l": "GTA 5 (2013)",
+      "r": "3 heroes"
+     },
+     {
+      "l": "GTA 6 (2026)",
+      "r": "Jason + Lucia",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1214.1,
+     "d": 1.8,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1207.1,
+     "d": 5.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "One answer only. Duo or trio?",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "DUO"
+     },
+     {
+      "t": "OR TRIO?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 7.2,
+     "d": 6.5,
+     "x": 0.5
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 1013.35,
+   "d": 3.4,
+   "x": 0.45
+  },
+  "kicker": "Reddit is split",
+  "lines": [
+   "DUO",
+   "OR TRIO?:sun"
+  ]
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "out": "gta6_ps2-bootleg_2026-12-14.mp4",
+ "source": "Source: Gameranx, IBTimes UK, GTABoom",
+ "seed": 7713,
+ "shot_len": 3,
+ "broll_auto": {
+  "tags": [
+   "street",
+   "funny",
+   "character",
+   "day"
+  ]
+ },
+ "segments": [
+  {
+   "say": "GTA 6 on {PS2|P S two}? Someone actually found it.",
+   "card": {
+    "type": "title",
+    "kicker": "Brazil bootleg",
+    "lines": [
+     {
+      "t": "GTA 6"
+     },
+     {
+      "t": "ON PS2?!",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 544.1,
+     "d": 2.42,
+     "x": 0.3
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1026.2,
+     "d": 3.7,
+     "x": 0.55
+    }
+   ]
+  },
+  {
+   "say": "A Redditor spotted the box at a market in Brazil.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 380.1,
+     "d": 2.38,
+     "x": 0.55
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1095.1,
+     "d": 8.8,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "The logo? A Roman five, with Six scribbled next to it.",
+   "card": {
+    "type": "list",
+    "title": "The box",
+    "rows": [
+     {
+      "l": "Console",
+      "r": "PS2"
+     },
+     {
+      "l": "Logo",
+      "r": "V + \"Six\""
+     },
+     {
+      "l": "Inside",
+      "r": "San Andreas?",
+      "hl": true
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Out_Now/GTAVI_Out_Now.mp4",
+     "t": 9.1,
+     "d": 0.9,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 554.45,
+     "d": 6.1,
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Fans think the disc is just a modded San Andreas.",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1144.1,
+     "d": 2.8,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 445.2,
+     "d": 2.5,
+     "x": 0.5
+    }
+   ]
+  },
+  {
+   "say": "A fake GTA 6 beat Rockstar by years!",
+   "card": null,
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 471.2,
+     "d": 5.6,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 1033.1,
+     "d": 2.8,
+     "x": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Would you buy it? Be honest.",
+   "card": {
+    "type": "title",
+    "lines": [
+     {
+      "t": "WOULD YOU"
+     },
+     {
+      "t": "BUY IT?",
+      "c": "sun"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_Out_Now/GTAVI_Out_Now.mp4",
+     "t": 5.25,
+     "d": 1.45,
+     "x": 0.5
+    },
+    {
+     "kind": "video",
+     "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+     "t": 544.1,
+     "d": 2.42,
+     "x": 0.3
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "shot": {
+   "kind": "video",
+   "src": "{V}/videos/GTAVI_An_Extended_Look/GTAVI_An_Extended_Look.mp4",
+   "t": 544.1,
+   "d": 2.42,
+   "x": 0.3
+  },
+  "kicker": "Brazil bootleg",
+  "lines": [
+   "GTA 6",
+   "ON PS2?!:sun"
+  ]
+ }
+}
